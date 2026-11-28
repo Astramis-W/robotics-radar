@@ -1272,6 +1272,22 @@
   "stage": "pilot",
   "updated": "2026-11-27"
  },
+ "everdrone--everdrone-e3": {
+  "categories": [
+   "aerial"
+  ],
+  "company_id": "everdrone",
+  "description": "Медицинский дрон.",
+  "first_seen": "2026-11-28",
+  "focus": [],
+  "id": "everdrone--everdrone-e3",
+  "name": "Everdrone E3",
+  "sources": [
+   "https://www.dronewatch.eu/everdrone-tests-drone-visibility-system-with-air-ambulance-helicopters/?utm_source=rss&utm_medium=rss&utm_campaign=everdrone-tests-drone-visibility-system-with-air-ambulance-helicopters"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-28"
+ },
  "exotec--skypod": {
   "categories": [
    "logistics"
@@ -1558,6 +1574,22 @@
   ],
   "stage": "pilot",
   "updated": "2026-11-19"
+ },
+ "humble-robotics--cabless-trucks": {
+  "categories": [
+   "delivery"
+  ],
+  "company_id": "humble-robotics",
+  "description": "Грузовики без кабины для роботизированных перевозок.",
+  "first_seen": "2026-11-28",
+  "focus": [],
+  "id": "humble-robotics--cabless-trucks",
+  "name": "Cabless trucks",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXg3TmJhN1NGbGNTOWZ3MS0yQmplb1BVUmQtM2lOeW9wWldlMUZoM29UUG81eG9WTVNfYlI5X2d4a3draEpCZjdZaUd0QjAyVURvYURXSnU0amVmdUQybkRvT2ZSbGFEVmx3VkRUbXRXNlF1T3BBUkRsTmdGLW1UWTEtc1g3NWF5U1FrOGFPUGRHa3pVcm9LaTNqQzIxNTNnMGpBVENFSVh3bjQ?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-28"
  },
  "intramotev--tugvolt": {
   "categories": [
@@ -4110,6 +4142,22 @@
   ],
   "stage": "pilot",
   "updated": "2026-11-24"
+ },
+ "zhenhai--podvodnye-svarochnye-roboty": {
+  "categories": [
+   "marine"
+  ],
+  "company_id": "zhenhai",
+  "description": "Роботы для подводной сварки.",
+  "first_seen": "2026-11-28",
+  "focus": [],
+  "id": "zhenhai--podvodnye-svarochnye-roboty",
+  "name": "Подводные сварочные роботы",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEVaazFYRmp1T3JuakgweEZFR29qUG1CTmo0b2FXUFFnaW5TWldwbzBDTTQxZDRjaHFRVklsUk9pTnpGU3lVa2tKUHl2QjBDNFZQRmdMWEpHTWl5X09OMk13U1RtdkFCTjNzZWZwV1pVRXhudWV5MnVCYXhOcFJWdkdDLTJWeXl6dllkamt6RUJ1cWU1ei1SdEszNW9MOHNFVWFqemFR?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-28"
  },
  "zipline--dostavka-dronami-zipline": {
   "categories": [

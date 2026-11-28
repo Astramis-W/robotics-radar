@@ -237,21 +237,23 @@
   "focus": [],
   "id": "agile-robots",
   "last_round": {
-   "as_of": "2026-11-19",
+   "as_of": "2026-11-26",
    "currency": "USD",
-   "investors": [],
-   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXM0U2NHTDBqdHN3dDVDUFM2dDdtdDVrWlZjTEJOam1fTjMwaVF3aEV4ajV6X0VScC1VVnJYSEpUZ1NxNFVXQjdMOXN0Z0VHM1RISnA1NFU1cWdCSExsc3FEMjFWUlRSQ3Q5d2pxWjZESXFHeVdaWHE3djlRcENTXzFQclp2cjBXTHh5QXU1NVEyYkZPWlg3MVpJMGxfelpSZVMzUlNLMWRlVU1JYUtaMlB4dGpCZw?oc=5",
+   "investors": [
+    "SoftBank"
+   ],
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUNzMkV3bEJJMWxQY2pydUNDdTZYejNpREs5dFQtUEZyUm1FY1d6STBxaFh1UzYzNmZ4LV9rNXF3bGptVmd3dl9uQVVyN3EwUUc2cVVhdHk0WTVkT25LMzZhamVJaDdaSk9OWDhNb0dHNXNSb0hpd25vcERGZVZTdm9DR2xFOWJWc1EtUg?oc=5",
    "type": "unknown",
    "usd": 500000000.0,
    "value": 500000000.0
   },
   "name": "Agile Robots",
   "origin": "news",
-  "updated": "2026-11-19",
+  "updated": "2026-11-28",
   "valuation": {
-   "as_of": "2026-11-17",
+   "as_of": "2026-11-26",
    "currency": "USD",
-   "source": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdnFCZUUxTFVMelJVZmhaZEVMOVBZMk9uOUVPSjNxRVY4Uno1aWhfZ2sxQ1k3RkhMazV3OUVvbjVDOWZkUTJFeUl1ZkpyZUVMSEI1UmRhbFNQVW1DZHlwMnUwTXh2anRxYzNnYXluZHZrb0RlRXAzd1lpM1RvWU9sWlpOLURoY2pXVVhXRmFpdU05RllZemhoMmMzUW1XOC1ZeDZHRXl6YjFMMHZYbF9oT0JaOFZJLURDNmE1WW5IS3JqeENYNThkRXRLZ3ZCOWR1VlBJSVI0ZTh1c2xrSEp3ZTRyWklSQjN5eGhoSUp2RmRfdmN4YzJjZ0JnNXdMbF9EMEVN?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUNzMkV3bEJJMWxQY2pydUNDdTZYejNpREs5dFQtUEZyUm1FY1d6STBxaFh1UzYzNmZ4LV9rNXF3bGptVmd3dl9uQVVyN3EwUUc2cVVhdHk0WTVkT25LMzZhamVJaDdaSk9OWDhNb0dHNXNSb0hpd25vcERGZVZTdm9DR2xFOWJWc1EtUg?oc=5",
    "usd": 8500000000.0,
    "value": 8500000000.0
   }
@@ -818,13 +820,13 @@
    "logistics"
   ],
   "country": "NO",
-  "description": "",
+  "description": "Производитель автоматизированных складских систем с роботами на сетке хранения.",
   "first_seen": "2026-11-16",
   "focus": [],
   "id": "autostore",
   "name": "AutoStore",
   "origin": "seed",
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
  },
  "auvsi": {
   "aliases": [
@@ -1834,7 +1836,9 @@
   "updated": "2026-11-17"
  },
  "dronetag": {
-  "aliases": [],
+  "aliases": [
+   "Dronetag s.r.o."
+  ],
   "categories": [
    "aerial",
    "security"
@@ -1846,7 +1850,7 @@
   "id": "dronetag",
   "name": "Dronetag",
   "origin": "news",
-  "updated": "2026-11-17"
+  "updated": "2026-11-28"
  },
  "dronewash": {
   "aliases": [
@@ -2119,7 +2123,7 @@
    "as_of": "2026-11-28",
    "currency": "USD",
    "investors": [],
-   "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1Y5c3NYcW8zSlJIUVdpSFlQQUVjSk1DNzVfWkl6ZTNGcmZ4MDdFQW8tLUszdDJKTUZnRl9MdjhTSkY0VGs5U1FvMjYxZkI0Y0FMUDRmTDh4dUtQb01fOFJJTmJXa0FBTnEwZWg3SDRBdERyQ2sycWltVkdsRlBUU2hZaGVYT1VWUUdRRXJ3?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2lqQlhlRHFGbHdncGpUY1dpaGZtMmNWQlhiT2hrWFF6WXEyd252NVVaOVJaejc2WHJ4c3RIVVJDWHFrT1ZsaWpKX3R0S1liRkZoWjcyQkdjQUcyck9CcDZxSzV5MmNBc2VIX2I5cnFzY2pCckZQZ1UwRTRYN0luNGtDb0lqeXdwaWxWMXhJYlRhaXM3RU8xTnVFUWJIRmJXSmhERkp2d1RPNzZxQV9BM25CSG9LZGc?oc=5",
    "type": "seed",
    "usd": 110000000.0,
    "value": 110000000.0
@@ -2239,7 +2243,7 @@
   "id": "everdrone",
   "name": "Everdrone",
   "origin": "news",
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
  },
  "exotec": {
   "aliases": [
@@ -2541,7 +2545,9 @@
   "aliases": [
    "Newbury Street II Acquisition Corp"
   ],
-  "categories": [],
+  "categories": [
+   "components"
+  ],
   "country": "US",
   "description": "",
   "first_seen": "2026-11-17",
@@ -2549,7 +2555,7 @@
   "id": "fort-robotics",
   "name": "Fort Robotics",
   "origin": "news",
-  "updated": "2026-11-17"
+  "updated": "2026-11-28"
  },
  "foundation": {
   "aliases": [
@@ -3132,17 +3138,17 @@
   "focus": [],
   "id": "humble-robotics",
   "last_round": {
-   "as_of": "2026-11-18",
+   "as_of": "2026-11-25",
    "currency": "USD",
    "investors": [],
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ3NQSEJSZGltZm1aT0UtcElDeFNQTEhGdnhxTmg0YTl5VXk1N3JnSkVTZTZOaS04aXBOUnBsc0ZQTlRocllpb05lODdXb3hnRU5sTzRnUHM1UzhOaEkydVlnSF9RRFA3VTRuQ1ZxVG1SUWljV2V0SHBvYTZLTzhyMnlFNDRzYUV4ZWFTS1dGelVqeWFNM1RxN05TLWRLRVlyZzlTeGE2QlpINTJ5bjRrMnZVM2szaV9ta3cyc1BOZ295TGc?oc=5",
-   "type": "series_a",
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXg3TmJhN1NGbGNTOWZ3MS0yQmplb1BVUmQtM2lOeW9wWldlMUZoM29UUG81eG9WTVNfYlI5X2d4a3draEpCZjdZaUd0QjAyVURvYURXSnU0amVmdUQybkRvT2ZSbGFEVmx3VkRUbXRXNlF1T3BBUkRsTmdGLW1UWTEtc1g3NWF5U1FrOGFPUGRHa3pVcm9LaTNqQzIxNTNnMGpBVENFSVh3bjQ?oc=5",
+   "type": "unknown",
    "usd": 51000000.0,
    "value": 51000000.0
   },
   "name": "Humble Robotics",
   "origin": "news",
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
  },
  "humyn-labs": {
   "aliases": [
@@ -3224,6 +3230,22 @@
   "name": "Imagry",
   "origin": "news",
   "updated": "2026-11-19"
+ },
+ "inaho": {
+  "aliases": [
+   "Inaho Europe"
+  ],
+  "categories": [
+   "agro"
+  ],
+  "country": "JP",
+  "description": "",
+  "first_seen": "2026-11-28",
+  "focus": [],
+  "id": "inaho",
+  "name": "Inaho",
+  "origin": "news",
+  "updated": "2026-11-28"
  },
  "indrocorp-technologies": {
   "aliases": [
@@ -4739,15 +4761,17 @@
  },
  "openai": {
   "aliases": [],
-  "categories": [],
+  "categories": [
+   "humanoid"
+  ],
   "country": "US",
-  "description": "",
+  "description": "Разработчик ИИ-моделей общего назначения.",
   "first_seen": "2026-11-17",
   "focus": [],
   "id": "openai",
   "name": "OpenAI",
   "origin": "news",
-  "updated": "2026-11-17"
+  "updated": "2026-11-28"
  },
  "orchard-robotics": {
   "aliases": [
@@ -4815,6 +4839,33 @@
   "name": "Oyy Technology",
   "origin": "news",
   "updated": "2026-11-23"
+ },
+ "parazero": {
+  "aliases": [
+   "ParaZero"
+  ],
+  "categories": [
+   "aerial"
+  ],
+  "country": "IL",
+  "description": "",
+  "first_seen": "2026-11-28",
+  "focus": [],
+  "id": "parazero",
+  "last_round": {
+   "as_of": "2026-11-27",
+   "currency": "USD",
+   "investors": [
+    "Xylo"
+   ],
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYlF3LS1kZVkwR3B6SGdiTEtkQ3J0eW80ZjhROTg1bWIwcm1SdHo0Wm5qOHdHWWNyUzJOZFpTdFowVlgtaW9BWXN5bEF0WkNCNmFMV3JUMDZrTzRtQV9yS25BZlJiZEpfeVItRTlyODU5ZVo3R3RqMHdmZk96NlJUMlBqQURyaHRBNlZmMC13SHA?oc=5",
+   "type": "debt",
+   "usd": 10000000.0,
+   "value": 10000000.0
+  },
+  "name": "ParaZero",
+  "origin": "news",
+  "updated": "2026-11-28"
  },
  "path-robotics": {
   "aliases": [],
@@ -5477,7 +5528,9 @@
  "robosense": {
   "aliases": [
    "Суншэн Иннovision",
-   "Суньсэн"
+   "Суньсэн",
+   "RoboSense Technology",
+   "速腾聚创"
   ],
   "categories": [
    "components"
@@ -5489,7 +5542,7 @@
   "id": "robosense",
   "name": "RoboSense",
   "origin": "news",
-  "updated": "2026-11-26"
+  "updated": "2026-11-28"
  },
  "robostrategy": {
   "aliases": [],
@@ -7003,6 +7056,20 @@
   "origin": "news",
   "updated": "2026-11-17"
  },
+ "vaml": {
+  "aliases": [],
+  "categories": [
+   "cleaning"
+  ],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-11-28",
+  "focus": [],
+  "id": "vaml",
+  "name": "VAML",
+  "origin": "news",
+  "updated": "2026-11-28"
+ },
  "vectigo": {
   "aliases": [
    "Vectigo Group"
@@ -7435,7 +7502,9 @@
    "小鹏",
    "XPENG's",
    "Xpeng Robotics",
-   "小鹏汽车"
+   "小鹏汽车",
+   "XPeng Motors",
+   "Китайская XPeng"
   ],
   "categories": [
    "humanoid",
@@ -7596,6 +7665,20 @@
   "name": "Zeromatter",
   "origin": "news",
   "updated": "2026-11-16"
+ },
+ "zhenhai": {
+  "aliases": [],
+  "categories": [
+   "marine"
+  ],
+  "country": "",
+  "description": "Разработчик подводных сварочных роботов.",
+  "first_seen": "2026-11-28",
+  "focus": [],
+  "id": "zhenhai",
+  "name": "Zhenhai",
+  "origin": "news",
+  "updated": "2026-11-28"
  },
  "zhonganjitai": {
   "aliases": [],
