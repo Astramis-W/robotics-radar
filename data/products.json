@@ -2204,6 +2204,24 @@
   "stage": "serial",
   "updated": "2026-11-27"
  },
+ "pendleton-uas-range--urban-operations-test-training-facility": {
+  "categories": [
+   "aerial",
+   "other"
+  ],
+  "company_id": "pendleton-uas-range",
+  "description": "Имитация городской застройки из контейнеров для полётов дронов и движения наземных роботов.",
+  "first_seen": "2026-11-29",
+  "focus": [],
+  "id": "pendleton-uas-range--urban-operations-test-training-facility",
+  "name": "Urban Operations Test & Training Facility",
+  "sources": [
+   "https://dronexl.co/2026/11/29/pendleton-uas-range-urban-test-site/",
+   "https://dronelife.com/2026/11/29/pendleton-urban-drone-testing-facility/"
+  ],
+  "stage": "pilot",
+  "updated": "2026-11-29"
+ },
  "peppermint-robotics--lineyka-cr-chistye-pomescheniya": {
   "categories": [
    "cleaning"

@@ -2243,7 +2243,7 @@
   "id": "everdrone",
   "name": "Everdrone",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "exotec": {
   "aliases": [
@@ -4914,6 +4914,22 @@
   "name": "Path2",
   "origin": "news",
   "updated": "2026-11-25"
+ },
+ "pendleton-uas-range": {
+  "aliases": [
+   "PUR"
+  ],
+  "categories": [
+   "aerial"
+  ],
+  "country": "US",
+  "description": "Испытательный полигон для дронов в Пендлтоне, Орегон, входящий в Pan-Pacific UAS Test Range Complex.",
+  "first_seen": "2026-11-29",
+  "focus": [],
+  "id": "pendleton-uas-range",
+  "name": "Pendleton UAS Range",
+  "origin": "news",
+  "updated": "2026-11-29"
  },
  "peppermint-robotics": {
   "aliases": [
@@ -7662,6 +7678,18 @@
   "name": "YYForce",
   "origin": "news",
   "updated": "2026-11-25"
+ },
+ "yzi-labs": {
+  "aliases": [],
+  "categories": [],
+  "country": "",
+  "description": "Инвестиционная структура, вкладывающая в стартапы робототехники и блокчейна.",
+  "first_seen": "2026-11-29",
+  "focus": [],
+  "id": "yzi-labs",
+  "name": "YZi Labs",
+  "origin": "news",
+  "updated": "2026-11-29"
  },
  "zacua-ventures": {
   "aliases": [
