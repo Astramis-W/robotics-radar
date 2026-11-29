@@ -2397,7 +2397,7 @@
    "value": 2300000.0,
    "year": null
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "ff-eai-robotics-ecosystem": {
   "aliases": [
@@ -2555,7 +2555,7 @@
   "id": "fort-robotics",
   "name": "Fort Robotics",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "foundation": {
   "aliases": [
@@ -3063,7 +3063,7 @@
   "id": "hexagon-robotics",
   "name": "Hexagon Robotics",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "hhla-sky": {
   "aliases": [
@@ -3663,17 +3663,17 @@
   "focus": [],
   "id": "korben",
   "last_round": {
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-28",
    "currency": "EUR",
    "investors": [],
-   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSjV0b3Z2M3Bfeldub0Fja2lIb3dqM2FlRExubjRueU11UU5QeFc5UjctVkNBVE5TSDhLVC1xbC1jMklTUjk2Q3MwcXJoSGp6QkdJV05GQkNhZUloVUFMclpZWWt0b0dBU2lacHBKUU1Eb3ItYjgzdWl5d2lkUUdBQXU1UHFaa2tRVjdmY1lHRVY2S0hHR1M2M0EzeE53di1Bc3kzT0xxVWFkcDRiRHBvbThkdWIxNHN0a1ZBU0xkVTV4bmJuZWNxVjk0cnBma3AtZVE?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1ZWekQ5S196UVU5MmJQYWZMYUNaeXgxdFRLMFp1YlExd3dfMW8wSGpSa0NKSmNIUUVabkNwTjFZT2JMLS11Y2tGVm5hekczekZvU1d4MXBwZVpfbEJVQ3J6bkRuODFDME5wY1A2NldMb2V5MEtRVDA4a1BMNkxrN3BDb0NNa3VtNFYxVFBMd3JxYVNwUzdSMFF6b3B6bEE?oc=5",
    "type": "unknown",
-   "usd": 11192641.83,
+   "usd": 11164159.11,
    "value": 10200000.0
   },
   "name": "Korben",
   "origin": "news",
-  "updated": "2026-11-27"
+  "updated": "2026-11-29"
  },
  "kraken-robotics": {
   "aliases": [
@@ -3769,23 +3769,23 @@
  "lakshya-aerotech": {
   "aliases": [],
   "categories": [],
-  "country": "",
+  "country": "IN",
   "description": "",
   "first_seen": "2026-11-25",
   "focus": [],
   "id": "lakshya-aerotech",
   "last_round": {
-   "as_of": "2026-11-25",
+   "as_of": "2026-11-26",
    "currency": "INR",
    "investors": [],
-   "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOWlTN3YwbUpWM2Z5clA3cHVaSmtsV2o5bW9PNWNGcXhRaG81ZHM1QVNUeElYQnA0ZzR0OVBVWHZHdHM4R3NLU2xYelVKRlBnZk1Ud1dqdEQ5SXl5LS1CUHFEVDktWU5yMHFobW1FRlA2QmdmazgtMmtqRVJkcmJXVnRmMWk?oc=5",
-   "type": "seed",
-   "usd": 269033.49,
+   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbjdicTRRLWFXRjdva0ZCb2UtRi15TFVHY1VPWWNOaG03M1JkS0o5Z3Jma1JUVDJSUW5lRkZGbEZoOFg0NXMxYkppeWJMc1I2cllQRzBGUHRtV3hkTk1vY1k3SHRIX1NiOHhic1FjWmZPRXp0d0ZwaHNTS0RzSjYwMS00b2hab2c1Z0pRV0xETU43emRVRmpmYmxHU0YwaklWb3pMMGVNcUs0V1puZFhvSDJ1RjhIejRHbWc?oc=5",
+   "type": "unknown",
+   "usd": 268977.56,
    "value": 25000000.0
   },
   "name": "Lakshya Aerotech",
   "origin": "news",
-  "updated": "2026-11-25"
+  "updated": "2026-11-29"
  },
  "lg-electronics": {
   "aliases": [
@@ -5598,11 +5598,11 @@
   "name": "ROBOTERA",
   "origin": "news",
   "robots_deployed": {
-   "as_of": "2026-11-27",
-   "source": "https://3dnews.ru/1151907",
+   "as_of": "2026-11-28",
+   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE16RW5leWMwQ0hHQlNuTjU1T2puV2tJX25XQ1Fjek5LMFRFM0R1bTRYREJPcGpNX0VfV3gxYWJUSEoyRUg3MW8zUDNqTlVVTUNnN3NDeEpTOF92d1FqVW5rWmZBaXJNdExkQ2lGZHlDeW0ydw?oc=5",
    "value": 45
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "robotis": {
   "aliases": [
@@ -6285,6 +6285,20 @@
   "origin": "news",
   "updated": "2026-11-18"
  },
+ "somnia-lab": {
+  "aliases": [],
+  "categories": [
+   "service"
+  ],
+  "country": "CN",
+  "description": "",
+  "first_seen": "2026-11-29",
+  "focus": [],
+  "id": "somnia-lab",
+  "name": "Somnia Lab",
+  "origin": "news",
+  "updated": "2026-11-29"
+ },
  "spie-nederland": {
   "aliases": [
    "SPIE"
@@ -6796,16 +6810,21 @@
   "updated": "2026-11-18"
  },
  "tm": {
-  "aliases": [],
-  "categories": [],
-  "country": "",
+  "aliases": [
+   "AGIBOT",
+   "Swancor"
+  ],
+  "categories": [
+   "humanoid"
+  ],
+  "country": "MY",
   "description": "",
   "first_seen": "2026-11-27",
   "focus": [],
   "id": "tm",
   "name": "TM",
   "origin": "news",
-  "updated": "2026-11-27"
+  "updated": "2026-11-29"
  },
  "tu-delft": {
   "aliases": [
@@ -7295,6 +7314,18 @@
   },
   "updated": "2026-11-27"
  },
+ "wetour-robotics": {
+  "aliases": [],
+  "categories": [],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-11-29",
+  "focus": [],
+  "id": "wetour-robotics",
+  "name": "Wetour Robotics",
+  "origin": "news",
+  "updated": "2026-11-29"
+ },
  "wheelies": {
   "aliases": [],
   "categories": [],
@@ -7527,7 +7558,7 @@
   },
   "name": "XPeng",
   "origin": "news",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "valuation": {
    "as_of": "2026-11-23",
    "currency": "USD",
