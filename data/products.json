@@ -3739,6 +3739,22 @@
   "stage": "serial",
   "updated": "2026-11-19"
  },
+ "ubtech--walker-s3": {
+  "categories": [
+   "humanoid"
+  ],
+  "company_id": "ubtech",
+  "description": "Гуманоидный робот с 8-часовыми сменами и вычислительной мощностью 2070 TOPS.",
+  "first_seen": "2026-11-29",
+  "focus": [],
+  "id": "ubtech--walker-s3",
+  "name": "Walker S3",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHVfWUx5cXVDN1ZzODRlNVdhR1huaGM1SEdTSGo5UFlMWDY5dXpYaElNU2V3cXBNMk1tcWktM0R0UW9VLWlrVU01STloa1RHS0xqM3hmLWVXQTFia0U2MC1PQ1BNWVJxdUFtZFRJT0lsT2xOa1RjTGRrV1NUNTlZaDI1d3BqQUYwS0FIc0xfSjc?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-29"
+ },
  "uc-berkeley--robosimstudio": {
   "categories": [
    "manufacturing",

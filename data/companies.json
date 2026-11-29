@@ -595,7 +595,7 @@
   "id": "apptronik",
   "name": "Apptronik",
   "origin": "seed",
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "apricity": {
   "aliases": [
@@ -1674,7 +1674,7 @@
   "id": "deep-robotics",
   "name": "DEEP Robotics",
   "origin": "news",
-  "updated": "2026-11-27"
+  "updated": "2026-11-29"
  },
  "dexory": {
   "aliases": [
@@ -2089,7 +2089,7 @@
   "id": "emag",
   "name": "EMAG",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "embention": {
   "aliases": [],
@@ -2322,7 +2322,9 @@
   "aliases": [
    "FF",
    "Faraday Future Intelligent Electric",
-   "FFAI"
+   "FFAI",
+   "Faraday Robotics",
+   "Faraday"
   ],
   "categories": [
    "delivery",
@@ -2343,7 +2345,7 @@
    "value": 2300000.0,
    "year": null
   },
-  "updated": "2026-11-25"
+  "updated": "2026-11-29"
  },
  "faresin": {
   "aliases": [],
@@ -3699,7 +3701,7 @@
    "value": 102200000.0,
    "year": 2026
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "kret": {
   "aliases": [
@@ -3953,17 +3955,17 @@
   "focus": [],
   "id": "lute",
   "last_round": {
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-29",
    "currency": "USD",
    "investors": [],
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWlqX0Zja3VMVXRqeC01U0xHbWR4NEJ2SThnNHdCRUMydWozUzhuZjRYOEJ0SHdJU3NrVHpIMVlqN29mZURON2xWS3BrY1pCd09iRDFyWFM2V0JCV2RrOUhpeGkybUd1b3o0V3pvSTVZQlFOdk9IbmRjeHlMVnBYU0gwTkotRGc4a2VpLUV0TEdSdy1CZkt1cG9zaXE?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXVpalpQRTBEWmNCVExwOE95QVRVX1NaTWxFX2lTb21jOVJNMWxrU1VQLWtBaDctTTY2UDl3eXcyWnhDdjhTLUhFMXBEQWZCdmc0Q1c2TGtydDZaaEgtQ1ZlMGhPRE1nU1owUGFkNFM4TWtCZnRuZWR6THlsckFGTS1HZDdZWWFKc2Ew?oc=5",
    "type": "unknown",
    "usd": 20000000.0,
    "value": 20000000.0
   },
   "name": "Lute",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "m-l-technologies": {
   "aliases": [
@@ -4217,14 +4219,14 @@
   "categories": [
    "aerial"
   ],
-  "country": "",
+  "country": "CH",
   "description": "Компания погодной аналитики, которая использует метеодроны для сбора данных о нижних слоях атмосферы.",
   "first_seen": "2026-11-21",
   "focus": [],
   "id": "meteomatics",
   "name": "Meteomatics",
   "origin": "news",
-  "updated": "2026-11-21"
+  "updated": "2026-11-29"
  },
  "microwatt": {
   "aliases": [
@@ -5585,7 +5587,9 @@
   "updated": "2026-11-17"
  },
  "robotera": {
-  "aliases": [],
+  "aliases": [
+   "China Post"
+  ],
   "categories": [
    "humanoid",
    "logistics"
@@ -5598,8 +5602,8 @@
   "name": "ROBOTERA",
   "origin": "news",
   "robots_deployed": {
-   "as_of": "2026-11-28",
-   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE16RW5leWMwQ0hHQlNuTjU1T2puV2tJX25XQ1Fjek5LMFRFM0R1bTRYREJPcGpNX0VfV3gxYWJUSEoyRUg3MW8zUDNqTlVVTUNnN3NDeEpTOF92d1FqVW5rWmZBaXJNdExkQ2lGZHlDeW0ydw?oc=5",
+   "as_of": "2026-11-29",
+   "source": "https://habr.com/ru/articles/1113686/?utm_campaign=1113686&utm_source=habrahabr&utm_medium=rss",
    "value": 45
   },
   "updated": "2026-11-29"
@@ -5852,7 +5856,8 @@
    "Самсунг"
   ],
   "categories": [
-   "manufacturing"
+   "manufacturing",
+   "humanoid"
   ],
   "country": "KR",
   "description": "Производитель электроники и полупроводников",
@@ -5861,7 +5866,7 @@
   "id": "samsung",
   "name": "Samsung",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "sanctuary-ai": {
   "aliases": [],
@@ -5938,7 +5943,7 @@
   "id": "sber",
   "name": "Сбер",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
  },
  "se3": {
   "aliases": [
@@ -6943,7 +6948,7 @@
   "id": "ubtech",
   "name": "UBTech",
   "origin": "seed",
-  "updated": "2026-11-22"
+  "updated": "2026-11-29"
  },
  "uc-berkeley": {
   "aliases": [
@@ -7780,7 +7785,8 @@
   "aliases": [
    "Zoomlion",
    "中联重科",
-   "Zoomlion Heavy Industry Science & Technology"
+   "Zoomlion Heavy Industry Science & Technology",
+   "Чжуньлун"
   ],
   "categories": [
    "construction"
@@ -7792,7 +7798,7 @@
   "id": "zoomlion",
   "name": "Zoomlion",
   "origin": "news",
-  "updated": "2026-11-27"
+  "updated": "2026-11-29"
  },
  "zoox": {
   "aliases": [
