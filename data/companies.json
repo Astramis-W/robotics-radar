@@ -113,15 +113,26 @@
    "cleaning"
   ],
   "country": "DE",
-  "description": "",
+  "description": "ADLATUS Robotics GmbH — немецкая робототехническая компания, разрабатывает автономные уборочные и подметальные роботы для промышленности, логистики, здравоохранения, коммерческих и общественных пространств. Роботы работают в паре с сервисными станциями. В августе 2026 года компания приобретается NE…",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://app.implisense.com/en/companies/adlatus-robotics-gmbh-ulm--DENXI7B17N84",
+   "value": 38
+  },
+  "enrich_note": "Закрытие сделки с NEURA не подтверждено первичными источниками (например, торговым реестром); PitchBook показывает её завершённой 24.08.2026. Суммы привлечения у агрегаторов (Caplight $3,77 млн, PitchBook $11,8 тыс.) не подтверждены, поэтому не включены. Грант BMBF от 08.11.2022 без суммы у Capligh…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "focus": [
    "floor"
   ],
+  "founded": 2015,
+  "hq_city": "Ulm",
   "id": "adlatus-robotics",
   "name": "Adlatus Robotics",
   "origin": "seed",
-  "updated": "2026-11-16"
+  "status": "acquired",
+  "updated": "2026-11-30",
+  "website": "https://www.adlatus.eu/en/"
  },
  "aerodata": {
   "aliases": [
@@ -569,15 +580,50 @@
    "inspection"
   ],
   "country": "US",
-  "description": "",
+  "description": "Американский производитель автономных промышленных дронов для мойки высоким давлением, покраски распылением и неразрушающего контроля. Клиенты: клининговые подрядчики, промышленные и коммунальные заказчики, военные.",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://leadiq.com/c/apellix/5a1dcc902300005c00d2e805",
+   "value": 15
+  },
+  "enrich_note": "Справка на 30.11.2026. Данные противоречивы: по последнему раунду CB Insights дает $750 тыс. за 04.04.2022, LeadIQ дает $300 тыс. за 01.08.2022; первичного пресс-релиза о раунде нет. Инвесторы по CB Insights (Paint the Future, IAGi) относятся ко всей компании, а не к последнему раунду. Сотрудники:…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "focus": [
    "facade"
   ],
+  "founded": 2014,
+  "funding_total": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://www.cbinsights.com/compare/aerial-power-vs-apellix",
+   "usd": 1750000.0,
+   "value": 1750000.0
+  },
+  "hq_city": "Jacksonville",
   "id": "apellix",
+  "last_round": {
+   "as_of": "2022-04-04",
+   "currency": "USD",
+   "investors": [],
+   "source": "https://www.cbinsights.com/compare/aerial-power-vs-apellix",
+   "type": "",
+   "usd": 750000.0,
+   "value": 750000.0
+  },
   "name": "Apellix",
   "origin": "seed",
-  "updated": "2026-11-16"
+  "revenue": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://www.jaxdailyrecord.com/news/2022/mar/24/robert-dahlstrom-trip-up-a-ladder-leads-to-drone-epiphany/",
+   "usd": 391000.0,
+   "value": 391000.0,
+   "year": 2021
+  },
+  "status": "active",
+  "updated": "2026-11-30",
+  "website": "https://www.apellix.com/"
  },
  "apptronik": {
   "aliases": [
@@ -851,15 +897,59 @@
    "cleaning"
   ],
   "country": "CA",
-  "description": "",
+  "description": "Канадская компания (Китченер, Онтарио). Разрабатывает и производит автономные роботы для уборки полов, в первую очередь для коммерческих объектов: аэропортов, складов, торговых центров. Основатели: Faizan Sheikh и Pablo Molina.",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://pitchbook.com/profiles/company/95735-71",
+   "value": 204
+  },
+  "enrich_note": "Последний раунд подтверждён только как Series C (27.09.2022, 70 млн USD). PitchBook и Crunchbase указывают Series D без даты и суммы, это не подтверждено, поэтому не записано. Tracxn называет последним Series C. Оценка: официально не раскрыта; Dealroom дает диапазон 250–500 млн USD от агрегатора, к…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "focus": [
    "floor"
   ],
+  "founded": 2014,
+  "funding_total": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://www.businesswire.com/news/home/20220927005330/en",
+   "usd": 107000000.0,
+   "value": 107000000.0
+  },
+  "hq_city": "Kitchener",
   "id": "avidbots",
+  "last_round": {
+   "as_of": "2022-09-27",
+   "currency": "USD",
+   "investors": [
+    "Jeneration Capital (лид)",
+    "True Ventures",
+    "Next 47",
+    "SOSV",
+    "GGV Capital",
+    "BDC Capital",
+    "Golden Ventures",
+    "Kensington Capital Partners",
+    "BMO Capital Partners",
+    "Golden Vision Capital",
+    "Nicola Wealth"
+   ],
+   "source": "https://avidbots.com/news/avidbots-raises-70m-in-series-c-funding/",
+   "type": "Series C",
+   "usd": 70000000.0,
+   "value": 70000000.0
+  },
   "name": "Avidbots",
   "origin": "seed",
-  "updated": "2026-11-16"
+  "robots_deployed": {
+   "as_of": "2022-09-27",
+   "source": "https://www.businesswire.com/news/home/20220927005330/en",
+   "value": 1000
+  },
+  "status": "active",
+  "updated": "2026-11-30",
+  "website": "https://avidbots.com"
  },
  "avride": {
   "aliases": [],
@@ -1084,21 +1174,47 @@
   "updated": "2026-11-25"
  },
  "blastman-robotics": {
-  "aliases": [],
+  "aliases": [
+   "Blastman Robotics Oy"
+  ],
   "categories": [
    "manufacturing",
    "inspection"
   ],
   "country": "FI",
-  "description": "",
+  "description": "Производит и поставляет роботизированные системы абразивной очистки и оборудование для обработки поверхностей. Клиенты: железнодорожный и дорожный транспорт, ветроэнергетика, литейные производства, энергетика.",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://www.asiakastieto.fi/yritykset/fi/blastman-robotics-oy/11035903/yleiskuva",
+   "value": 43
+  },
+  "enrich_note": "Совпадений с другой компанией не обнаружено. Год основания в справке не указан: дата 14.07.1997 это дата регистрации юрлица, поэтому founded_year=0. Инвестиционные данные (сумма, последний раунд, оценка) не найдены. Tracxn называет Profita единственным инвестором, но сумма скрыта; PitchBook показыв…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "focus": [
    "tank"
   ],
+  "hq_city": "Кемпеле",
   "id": "blastman-robotics",
+  "inn": "1103590-3",
   "name": "Blastman Robotics",
   "origin": "seed",
-  "updated": "2026-11-16"
+  "revenue": {
+   "as_of": "2026-11-30",
+   "currency": "EUR",
+   "source": "https://www.asiakastieto.fi/yritykset/fi/blastman-robotics-oy/11035903/taloustiedot",
+   "usd": 15864335.6,
+   "value": 14505000.0,
+   "year": 2025
+  },
+  "robots_deployed": {
+   "as_of": "2026-11-30",
+   "source": "https://www.blastman.com/news.html?p99=7",
+   "value": 250
+  },
+  "status": "active",
+  "updated": "2026-11-30",
+  "website": "https://www.blastman.com"
  },
  "bluebotics": {
   "aliases": [
@@ -1239,15 +1355,49 @@
    "components"
   ],
   "country": "US",
-  "description": "",
+  "description": "Программная платформа автономности BrainOS для коммерческих роботов. Используется производителями оборудования и предприятиями для автоматизации уборки полов и сканирования товара. Роботов выпускают партнёры (OEM), например Tennant. Клиенты: ритейл, склады, аэропорты, больницы, школы.",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://pitchbook.com/profiles/company/54706-42",
+   "value": 303
+  },
+  "enrich_note": "Справка подтверждает, что найдена именно робототехническая компания Brain Corp. Статус: работает, частная; при этом CB Insights на одной странице пишет «Acquired», на другой «Corporate Minority | Alive», покупку никто не подтвердил. Общая сумма привлечения не выбрана, потому что источники расходятс…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "focus": [
    "floor"
   ],
+  "founded": 2009,
+  "hq_city": "San Diego",
   "id": "brain",
+  "last_round": {
+   "as_of": "2024-02-21",
+   "currency": "USD",
+   "investors": [
+    "Tennant"
+   ],
+   "source": "https://tracxn.com/d/companies/brain-corp/__oDIthtlgORKiRoGSFLIvjmYCN3Hg5sti9BQBUsdhytI/funding-and-investors",
+   "type": "Series D",
+   "usd": 32000000.0,
+   "value": 32000000.0
+  },
   "name": "Brain Corp",
   "origin": "seed",
-  "updated": "2026-11-16"
+  "robots_deployed": {
+   "as_of": "2026-08-06",
+   "source": "https://www.prnewswire.com/news-releases/brain-corp-reports-68-growth-in-global-deployments-as-enterprise-robots-log-more-than-5-3-million-autonomous-hours-in-h1-2026--302842609.html",
+   "value": 50000
+  },
+  "status": "active",
+  "updated": "2026-11-30",
+  "valuation": {
+   "as_of": "2020-04",
+   "currency": "USD",
+   "source": "https://forgeglobal.com/brain-corp_ipo/",
+   "usd": 464230000.0,
+   "value": 464230000.0
+  },
+  "website": "https://www.braincorp.com"
  },
  "brightai": {
   "aliases": [
@@ -2687,21 +2837,50 @@
  },
  "gausium": {
   "aliases": [
-   "Gaussian Robotics"
+   "Gaussian Robotics",
+   "Shanghai Gaussian Automation Technology Development Co., Ltd.",
+   "上海高仙自动化科技发展有限公司"
   ],
   "categories": [
    "cleaning"
   ],
   "country": "CN",
-  "description": "",
+  "description": "Производитель коммерческих клининговых роботов для уборки полов (Gausium, Gaussian Robotics). Роботы работают в офисах, торговых центрах, отелях и супермаркетах.",
+  "enrich_note": "Найдена нужная компания-производитель, не однофамилец. Итоговая сумма привлечённых средств не согласуется между агрегаторами, поэтому funding_total не заполнен. Инвесторы последнего раунда (Series D, 2024) не подтверждены, поле пустое. Оценка 1,3 млрд USD взята у Dealroom и является вторичной, дата…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "focus": [
    "floor"
   ],
+  "founded": 2013,
+  "hq_city": "Шанхай",
   "id": "gausium",
+  "last_round": {
+   "as_of": "2024-05-14",
+   "currency": "USD",
+   "investors": [],
+   "source": "https://tracxn.com/d/companies/gausium/__YEQ_yJIz5labstPDgeaccIlQHZIk7eKwpCVKLj5vAhY",
+   "type": "Series D",
+   "usd": 50000000.0,
+   "value": 50000000.0
+  },
   "name": "Gausium",
   "origin": "seed",
-  "updated": "2026-11-16"
+  "robots_deployed": {
+   "as_of": "2026-02-25",
+   "source": "https://gausium.com/2026/02/25/future-of-commercial-cleaning-robots/",
+   "value": 40000
+  },
+  "status": "active",
+  "updated": "2026-11-30",
+  "valuation": {
+   "as_of": "",
+   "currency": "USD",
+   "source": "https://app.dealroom.co/companies/gaussian_robot",
+   "usd": 1300000000.0,
+   "value": 1300000000.0
+  },
+  "website": "https://gausium.com/"
  },
  "ge-vernova": {
   "aliases": [
@@ -2726,15 +2905,61 @@
    "inspection"
   ],
   "country": "US",
-  "description": "",
+  "description": "Строит роботов с ИИ для обслуживания критической инфраструктуры в оборонной, энергетической и промышленной отраслях. Роботы умеют ползать, плавать и летать. Данные передаются в ПО Cantilever.",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://tracxn.com/d/companies/gecko-robotics/__RUAwNj05C8plRJbH9mMpbVMBBpI_c3tCQCLj2VAXzqk",
+   "value": 320
+  },
+  "enrich_note": "Найдена именно робототехническая компания Gecko Robotics, не однофамилец. Справка на 30.11.2026. Суммарное привлечение не подтверждено: Tracxn 354 млн, Exa 347 млн, CB Insights 345,42 млн, поэтому поле оставлено пустым. Раунд Series D-II от 05.01.2026 (Nour Nouf Ventures) не подтверждён компанией,…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "focus": [
    "tank"
   ],
+  "founded": 2013,
+  "hq_city": "Питтсбург",
   "id": "gecko-robotics",
+  "last_round": {
+   "as_of": "2025-06-12",
+   "currency": "USD",
+   "investors": [
+    "Cox Enterprises",
+    "USIT",
+    "XN",
+    "Founders Fund",
+    "Y Combinator"
+   ],
+   "source": "https://www.nbcdfw.com/news/business/money-report/gecko-robotics-raises-125-million-in-deal-valuing-critical-infrastructure-startup-over-1-billion/3861937/",
+   "type": "Series D",
+   "usd": 125000000.0,
+   "value": 125000000.0
+  },
   "name": "Gecko Robotics",
   "origin": "seed",
-  "updated": "2026-11-16"
+  "revenue": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://www.cbinsights.com/company/gecko-robotics/financials",
+   "usd": 34500000.0,
+   "value": 34500000.0,
+   "year": 2023
+  },
+  "robots_deployed": {
+   "as_of": "2026-03-17",
+   "source": "https://finance.yahoo.com/news/us-pacific-fleet-deploy-wall-101139832.html",
+   "value": 250
+  },
+  "status": "active",
+  "updated": "2026-11-30",
+  "valuation": {
+   "as_of": "2025-06-12",
+   "currency": "USD",
+   "source": "https://www.geckorobotics.com/news/gecko-reaches-unicorn-status",
+   "usd": 1250000000.0,
+   "value": 1250000000.0
+  },
+  "website": "https://www.geckorobotics.com/"
  },
  "geek": {
   "aliases": [
@@ -3031,20 +3256,40 @@
   "updated": "2026-11-25"
  },
  "hausbots": {
-  "aliases": [],
+  "aliases": [
+   "HAUSBOTS LIMITED"
+  ],
   "categories": [
    "inspection"
   ],
   "country": "GB",
-  "description": "",
+  "description": "Британская робототехническая компания (юрлицо HAUSBOTS LIMITED). Проектирует и производит гусеничные роботы-краулеры для инспекции и обслуживания вертикальных поверхностей в химической, пищевой, энергетической и ядерной отраслях.",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://huntukvisasponsors.com/company/hausbots-ltd-gvijdgvtav1l",
+   "value": 8
+  },
+  "enrich_note": "Сумма funding_total (2,3 млн GBP) сложена мной из данных самой компании: 1,5 млн GBP венчурного капитала и 800 тыс. GBP грантов Innovate UK; это не итог одного источника. Агрегаторы расходятся (от $250 тыс. до $2,55 млн), поэтому их цифры не записаны. Дата последнего раунда не подтверждена: Tracxn…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-16",
   "focus": [
    "tank"
   ],
+  "founded": 2018,
+  "funding_total": {
+   "as_of": "2026-11-30",
+   "currency": "GBP",
+   "source": "https://cp.catapult.org.uk/article/meet-the-innovator-aiming-high-with-wall-climbing-robots/",
+   "usd": 3012667.61,
+   "value": 2300000.0
+  },
+  "hq_city": "Бирмингем",
   "id": "hausbots",
   "name": "HausBots",
   "origin": "seed",
-  "updated": "2026-11-16"
+  "status": "active",
+  "updated": "2026-11-30",
+  "website": "https://hausbots.com/"
  },
  "heriot-watt-university": {
   "aliases": [
@@ -4119,21 +4364,57 @@
  },
  "matic": {
   "aliases": [
-   "Mehul"
+   "Mehul",
+   "Matician"
   ],
   "categories": [
    "cleaning"
   ],
   "country": "",
-  "description": "",
+  "description": "Американская робототехническая компания, которая проектирует и производит полностью автономных роботов-пылесосов с функцией мытья пола для домохозяйств. Роботы используют компьютерное зрение, 3D-картографию и машинное обучение. Продажи идут напрямую через собственный сайт, клиенты в США. Основатели…",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://www.entrepreneur.com/building-a-business/he-left-google-to-fix-a-really-stupid-household-product-the-delightful-solution-has-generated-20-million-in-revenue",
+   "value": 110
+  },
+  "enrich_note": "Финансовые данные в основном со слов основателя и из агрегаторов, а не из отчетности. Всего привлечено: по entrepreneur.com и thestar.com.my $115 млн внешних инвестиций, PitchBook, Tracxn и CB Insights дают $107 млн (до раунда января 2026 г.), fobi.com дает ~$167 млн, quantlogix.ai дает ~$145 млн (…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-26",
   "focus": [
    "floor"
   ],
+  "founded": 2017,
+  "funding_total": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://www.entrepreneur.com/building-a-business/he-left-google-to-fix-a-really-stupid-household-product-the-delightful-solution-has-generated-20-million-in-revenue",
+   "usd": 115000000.0,
+   "value": 115000000.0
+  },
+  "hq_city": "Mountain View",
   "id": "matic",
+  "last_round": {
+   "as_of": "2026-01-30",
+   "currency": "USD",
+   "investors": [
+    "Sutter Hill Ventures",
+    "Valor",
+    "Atreides Management"
+   ],
+   "source": "https://www.tbpndigest.com/story/2026-01-29/matic-raises-60m-and-scales-to-6000-home-cleaning-robots-after-key-pricing-lessons",
+   "type": "",
+   "usd": 60000000.0,
+   "value": 60000000.0
+  },
   "name": "Matic",
   "origin": "news",
-  "updated": "2026-11-26"
+  "robots_deployed": {
+   "as_of": "с ноября 2",
+   "source": "https://www.entrepreneur.com/building-a-business/he-left-google-to-fix-a-really-stupid-household-product-the-delightful-solution-has-generated-20-million-in-revenue",
+   "value": 13000
+  },
+  "status": "active",
+  "updated": "2026-11-30"
  },
  "matternet": {
   "aliases": [],
@@ -5312,17 +5593,26 @@
  },
  "puralink": {
   "aliases": [
-   "Puralink"
+   "Puralink",
+   "Pura Link Pty Ltd"
   ],
   "categories": [
    "inspection"
   ],
   "country": "AU",
-  "description": "Разработчик роботов для инспекции трубопроводов.",
+  "description": "Австралийская компания, делает Ferret, модульного автономного робота для инспекции труб, и облачную платформу PuralinkOS для операторов критической инфраструктуры (сточные воды, энергетика, горнодобыча).",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://www.startupdaily.net/topic/funding/cheque-in-8-startups-raised-111-2-million-to-end-november/",
+   "value": 16
+  },
+  "enrich_note": "Год основания не определён: Preqin и Roboticsconnected дают 2022, Peak XV и юрлицо Pura Link Pty Ltd (зарегистрировано 31.08.2023) дают 2023, поэтому поле оставлено 0. Точная дата последнего раунда неизвестна, есть только конец ноября 2026, поле записано как 2026-11. Оценка AFR указана как более A$…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-30",
   "focus": [
    "tank"
   ],
+  "hq_city": "Сидней",
   "id": "puralink",
   "last_round": {
    "as_of": "2026-11-30",
@@ -5335,7 +5625,15 @@
   },
   "name": "Puralink",
   "origin": "news",
-  "updated": "2026-11-30"
+  "status": "active",
+  "updated": "2026-11-30",
+  "valuation": {
+   "as_of": "",
+   "currency": "AUD",
+   "source": "https://www.startupdaily.net/topic/funding/cheque-in-8-startups-raised-111-2-million-to-end-november/",
+   "usd": 16613680.1,
+   "value": 25000000.0
+  }
  },
  "qlayers": {
   "aliases": [],
@@ -6817,15 +7115,34 @@
    "service"
   ],
   "country": "GB",
-  "description": "Британская сеть супермаркетов.",
+  "description": "Британская розничная сеть: супермаркеты, магазины у дома, онлайн-торговля и оптовые поставки через Booker. Публичная компания (LSE: TSCO, FTSE 100). Не производитель робототехники: роботов закупает и внедряет как клиент.",
+  "employees": {
+   "as_of": "2026-11-30",
+   "source": "https://financialfilings.com/filings/tesco-plc/annual-report/2026/49680475/",
+   "value": 341108
+  },
+  "enrich_note": "Запись относится к Tesco как клиенту, а не производителю; в базе производителей и интеграторов её нужно пометить как «клиент/покупатель». Выручка £73,7 млрд — статутная за 53 недели по 28.02.2026; групповые продажи (без НДС и топлива) за FY2025/26 — £66 588 млн (https://uk.marketscreener.com/news/t…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-24",
   "focus": [
    "floor"
   ],
+  "founded": 1919,
+  "hq_city": "Welwyn Garden City",
   "id": "tesco",
   "name": "Tesco",
   "origin": "news",
-  "updated": "2026-11-27"
+  "revenue": {
+   "as_of": "2026-11-30",
+   "currency": "GBP",
+   "source": "https://www.directorstalkinterviews.com/tesco-plc-posts-strong-h1-202526-sales-growth-and-raises-interim-dividend/4121218818",
+   "usd": 96536349144.6,
+   "value": 73700000000.0,
+   "year": 2026
+  },
+  "status": "active",
+  "updated": "2026-11-30",
+  "website": "http://www.tescoplc.com"
  },
  "tesla": {
   "aliases": [
@@ -7330,21 +7647,52 @@
  },
  "viabot": {
   "aliases": [
-   "Viabot"
+   "Viabot",
+   "ViaBot Inc.",
+   "Gnetic"
   ],
   "categories": [
    "cleaning"
   ],
   "country": "US",
-  "description": "Разработчик автономных мобильных роботов для уборки больших открытых территорий.",
+  "description": "Американская робототехническая компания (ViaBot Inc.), которая делает автономных уличных роботов-уборщиков для крупных коммерческих территорий по модели RaaS. Роботы также обнаруживают праздношатание и проникновение.",
+  "enrich_note": "Год основания расходится: 2016 (facilityexecutive, LinkedIn) против 2015 (CB Insights, где компания ранее называлась Gnetic); публичный запуск 2021 — это не основание. Штаб-квартира: в пресс-релизе 2026 года Санта-Клара, более старые источники называют Саннивейл и Сан-Франциско. Всего привлечено: п…",
+  "enriched_at": "2026-11-30",
   "first_seen": "2026-11-24",
   "focus": [
    "floor"
   ],
+  "founded": 2016,
+  "funding_total": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://www.prnewswire.com/news-releases/viabot-announces-24m-series-a-to-scale-precision-outdoor-commercial-property-care-302882113.html",
+   "usd": 43000000.0,
+   "value": 43000000.0
+  },
+  "hq_city": "Санта-Клара",
   "id": "viabot",
+  "last_round": {
+   "as_of": "2026-09-17",
+   "currency": "USD",
+   "investors": [
+    "Walden International",
+    "CDIB Capital Group",
+    "Stalwart Ventures",
+    "Baseline Ventures",
+    "Era Ventures",
+    "Morado Ventures",
+    "SOSV"
+   ],
+   "source": "https://salestools.io/en/report/viabot-raises-24m-series-a-september-2026",
+   "type": "Series A",
+   "usd": 24000000.0,
+   "value": 24000000.0
+  },
   "name": "Viabot",
   "origin": "news",
-  "updated": "2026-11-24"
+  "status": "active",
+  "updated": "2026-11-30"
  },
  "viam": {
   "aliases": [],

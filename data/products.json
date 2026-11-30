@@ -90,6 +90,49 @@
   "stage": "unknown",
   "updated": "2026-11-17"
  },
+ "adlatus-robotics--cr700c-d-so-stantsiey-s700-2": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "adlatus-robotics",
+  "description": "Автономный скрубберный робот. C — вариант с роликовой щёткой, D — с дисковой. Имеет сертификат CE, экспонировался на LogiMAT 2026.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "adlatus-robotics--cr700c-d-so-stantsiey-s700-2",
+  "name": "CR700C/D (со станцией S700-2)",
+  "price": {
+   "as_of": "2026-11-30",
+   "currency": "EUR",
+   "source": "https://jk.de/Adlatus-CR700-D/43010006",
+   "usd": 57966.89,
+   "value": 53000.0
+  },
+  "sources": [
+   "https://jk.de/Adlatus-CR700-D/43010006"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "adlatus-robotics--sr1300": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "adlatus-robotics",
+  "description": "Автономный подметально-вакуумный робот для логистики и промышленности, платформа Trusted Robotics. Представлен на LogiMAT 2026.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "adlatus-robotics--sr1300",
+  "name": "SR1300",
+  "sources": [
+   "https://www.adlatus.eu/autonomes-kehrsaugroboter-system-sr1300/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
  "aerodata--aeroforce-x": {
   "categories": [
    "aerial"
@@ -333,6 +376,148 @@
   "stage": "unknown",
   "updated": "2026-11-22"
  },
+ "apellix--b1": {
+  "categories": [
+   "aerial",
+   "inspection"
+  ],
+  "company_id": "apellix",
+  "description": "Источник указывает стандартную модель за $40 000, но соответствие этой модели именно B1 не подтверждено",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "facade"
+  ],
+  "id": "apellix--b1",
+  "name": "B1",
+  "sources": [
+   "https://inspenet.com/en/inspenet-tv/pressure-washing-drone-apellix-tanks/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "apellix--dron-dlya-nerazrushayuschego-kontrolya-ndt": {
+  "categories": [
+   "aerial",
+   "inspection"
+  ],
+  "company_id": "apellix",
+  "description": "Дрон с датчиком на возвышенной поверхности, на который выдан шестой патент США; стадия и цена не раскрыты",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "facade"
+  ],
+  "id": "apellix--dron-dlya-nerazrushayuschego-kontrolya-ndt",
+  "name": "Дрон для неразрушающего контроля (NDT)",
+  "sources": [
+   "https://www.apellix.com/blog/"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
+ "apellix--power-wash-drone-b2": {
+  "categories": [
+   "aerial",
+   "inspection"
+  ],
+  "company_id": "apellix",
+  "description": "Дрон для мойки высоким давлением, цена с аксессуарами",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "facade"
+  ],
+  "id": "apellix--power-wash-drone-b2",
+  "name": "Power Wash Drone B2",
+  "price": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://dronelife.com/2026/08/17/what-is-the-best-commercial-cleaning-drone-in-2026-specs-prices-and-a-head-to-head-comparison/",
+   "usd": 47000.0,
+   "value": 47000.0
+  },
+  "sources": [
+   "https://dronelife.com/2026/08/17/what-is-the-best-commercial-cleaning-drone-in-2026-specs-prices-and-a-head-to-head-comparison/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "apellix--power-wash-drone-blue-ndaa": {
+  "categories": [
+   "aerial",
+   "inspection"
+  ],
+  "company_id": "apellix",
+  "description": "Дрон для мойки высоким давлением, соответствует требованиям NDAA",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "facade"
+  ],
+  "id": "apellix--power-wash-drone-blue-ndaa",
+  "name": "Power Wash Drone Blue (NDAA)",
+  "price": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://dronelife.com/2026/08/17/what-is-the-best-commercial-cleaning-drone-in-2026-specs-prices-and-a-head-to-head-comparison/",
+   "usd": 60000.0,
+   "value": 60000.0
+  },
+  "sources": [
+   "https://dronelife.com/2026/08/17/what-is-the-best-commercial-cleaning-drone-in-2026-specs-prices-and-a-head-to-head-comparison/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "apellix--spray-painting-drone-blue": {
+  "categories": [
+   "aerial",
+   "inspection"
+  ],
+  "company_id": "apellix",
+  "description": "Дрон для покраски распылением; серийность по данным реселлера",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "facade"
+  ],
+  "id": "apellix--spray-painting-drone-blue",
+  "name": "Spray Painting Drone Blue",
+  "price": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://rippingitoutdoors.com/collections/spray-drones",
+   "usd": 89000.0,
+   "value": 89000.0
+  },
+  "sources": [
+   "https://rippingitoutdoors.com/collections/spray-drones"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "apellix--versiya-s-pitaniem-ot-zemli": {
+  "categories": [
+   "aerial",
+   "inspection"
+  ],
+  "company_id": "apellix",
+  "description": "Версия дрона с питанием от земли",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "facade"
+  ],
+  "id": "apellix--versiya-s-pitaniem-ot-zemli",
+  "name": "Версия с питанием от земли",
+  "price": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://inspenet.com/en/inspenet-tv/pressure-washing-drone-apellix-tanks/",
+   "usd": 82000.0,
+   "value": 82000.0
+  },
+  "sources": [
+   "https://inspenet.com/en/inspenet-tv/pressure-washing-drone-apellix-tanks/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
  "apptronik--apollo": {
   "categories": [
    "humanoid",
@@ -470,6 +655,49 @@
   "stage": "serial",
   "updated": "2026-11-30"
  },
+ "avidbots--kas": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "avidbots",
+  "description": "Компактный роботизированный скруббер, serial-стадия по наличию в продаже. Цена у реселлера 63 567 USD.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "avidbots--kas",
+  "name": "Kas",
+  "price": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://www.sweepscrub.com/products/avidbots-kas-robotic-floor-scrubber-22-disk-12-gallon-lithium-battery-includes-installation-and-deployment-included",
+   "usd": 63567.0,
+   "value": 63567.0
+  },
+  "sources": [
+   "https://www.sweepscrub.com/products/avidbots-kas-robotic-floor-scrubber-22-disk-12-gallon-lithium-battery-includes-installation-and-deployment-included"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "avidbots--neo-2-neo-2w": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "avidbots",
+  "description": "Большой роботизированный скруббер; 2W предназначен для складов и производства. Установлен у клиентов. Программная подписка оплачивается отдельно после первого года. Цена официально не раскрыта; у реселлера встречается диапазон 79 830–85 967 USD.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "avidbots--neo-2-neo-2w",
+  "name": "Neo 2 / Neo 2W",
+  "sources": [
+   "https://cleaningpartsdirect.com/collections/scrubbers-price-desc"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
  "bentic--jupiter": {
   "categories": [
    "manufacturing",
@@ -518,6 +746,120 @@
   ],
   "stage": "unknown",
   "updated": "2026-11-17"
+ },
+ "blastman-robotics--b16xs": {
+  "categories": [
+   "manufacturing",
+   "inspection"
+  ],
+  "company_id": "blastman-robotics",
+  "description": "Робот 4.0 для абразивной очистки",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "blastman-robotics--b16xs",
+  "name": "B16XS",
+  "sources": [
+   "https://railway-news.com/suppliers/blastman-robotics-integrated-blasting-lines-supplier/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "blastman-robotics--b20cs": {
+  "categories": [
+   "manufacturing",
+   "inspection"
+  ],
+  "company_id": "blastman-robotics",
+  "description": "Робот 4.0 для абразивной очистки",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "blastman-robotics--b20cs",
+  "name": "B20CS",
+  "sources": [
+   "https://railway-news.com/suppliers/blastman-robotics-integrated-blasting-lines-supplier/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "blastman-robotics--b20lws": {
+  "categories": [
+   "manufacturing",
+   "inspection"
+  ],
+  "company_id": "blastman-robotics",
+  "description": "Робот 4.0 для абразивной очистки",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "blastman-robotics--b20lws",
+  "name": "B20LWS",
+  "sources": [
+   "https://railway-news.com/suppliers/blastman-robotics-integrated-blasting-lines-supplier/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "blastman-robotics--b20s": {
+  "categories": [
+   "manufacturing",
+   "inspection"
+  ],
+  "company_id": "blastman-robotics",
+  "description": "Портальный робот с телескопической и шарнирной стрелами, робот 4.0 для абразивной очистки",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "blastman-robotics--b20s",
+  "name": "B20S",
+  "sources": [
+   "https://railway-news.com/suppliers/blastman-robotics-integrated-blasting-lines-supplier/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "blastman-robotics--blastman-studio": {
+  "categories": [
+   "manufacturing",
+   "inspection"
+  ],
+  "company_id": "blastman-robotics",
+  "description": "ПО для офлайн-программирования роботов",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "blastman-robotics--blastman-studio",
+  "name": "Blastman Studio",
+  "sources": [
+   "https://railway-news.com/suppliers/blastman-robotics-integrated-blasting-lines-supplier/"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
+ "blastman-robotics--compact-robot-40": {
+  "categories": [
+   "manufacturing",
+   "inspection"
+  ],
+  "company_id": "blastman-robotics",
+  "description": "Компактный робот 4.0 для абразивной очистки",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "blastman-robotics--compact-robot-40",
+  "name": "Compact robot 4.0",
+  "sources": [
+   "https://railway-news.com/suppliers/blastman-robotics-integrated-blasting-lines-supplier/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
  },
  "bluebotics--ant": {
   "categories": [
@@ -660,6 +1002,82 @@
   ],
   "stage": "serial",
   "updated": "2026-11-21"
+ },
+ "brain--brainos-clean-20-s-selfpath-ai": {
+  "categories": [
+   "cleaning",
+   "components"
+  ],
+  "company_id": "brain",
+  "description": "Программное обновление для роботов Tennant X-series. Развёртывание с недели 6 апреля 2026 г., на весь парк X-series в мае. Робот сам строит маршруты без ручного обучения.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "brain--brainos-clean-20-s-selfpath-ai",
+  "name": "BrainOS Clean 2.0 с SelfPath AI",
+  "sources": [
+   "https://www.roboticstomorrow.com/news/2026/04/07/brain-corp-launches-brainos-clean-20-with-selfpath-ai-advancing-adaptive-autonomy-for-tennant-company-floor-cleaning-robots/26371/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "brain--brainos-clean-suite-sense-suite-inventory-scan": {
+  "categories": [
+   "cleaning",
+   "components"
+  ],
+  "company_id": "brain",
+  "description": "Серия продуктов для уборки и сканирования товара. Sam's Club завершил в октябре 2022 г. развёртывание около 600 башен Inventory Scan.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "brain--brainos-clean-suite-sense-suite-inventory-scan",
+  "name": "BrainOS Clean Suite, Sense Suite, Inventory Scan",
+  "sources": [
+   "https://yespress.io/brain"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "brain--semanticheskoe-kartirovanie": {
+  "categories": [
+   "cleaning",
+   "components"
+  ],
+  "company_id": "brain",
+  "description": "В разработке. В мае 2026 г. объявлено сотрудничество с UC San Diego. Срок выхода не найден.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "brain--semanticheskoe-kartirovanie",
+  "name": "Семантическое картирование",
+  "sources": [
+   "https://leadiq.com/c/brain-corp/5a1d9d532300005c008d2bc8"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
+ "brain--shelfoptix": {
+  "categories": [
+   "cleaning",
+   "components"
+  ],
+  "company_id": "brain",
+  "description": "Управляемый сервис анализа полок, запущен с Driveline в сентябре 2025 г. Использует портативные сканеры вместо роботов.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "brain--shelfoptix",
+  "name": "ShelfOptix",
+  "sources": [
+   "https://yespress.io/brain"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
  },
  "brightai--ai-copilot": {
   "categories": [
@@ -1422,6 +1840,190 @@
   "stage": "serial",
   "updated": "2026-11-17"
  },
+ "gausium--beetle": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "gausium",
+  "description": "Промышленный подметальщик; представлен",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "gausium--beetle",
+  "name": "Beetle",
+  "sources": [],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
+ "gausium--mira": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "gausium",
+  "description": "Новый робот с самоочисткой; стадия не найдена",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "gausium--mira",
+  "name": "Mira",
+  "sources": [],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
+ "gausium--omnie": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "gausium",
+  "description": "Развёрнут у ритейлеров (Auchan, AB Vassilopoulos, Selver)",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "gausium--omnie",
+  "name": "Omnie",
+  "sources": [
+   "https://gausium.com/case/ab-vassilopoulos-supermarkets/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "gausium--phantas-v-t-ch-s1-pro": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "gausium",
+  "description": "Универсальный робот: пылесос, подметание, мойка, влажная уборка; более 8 000 штук за 2023 год",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "gausium--phantas-v-t-ch-s1-pro",
+  "name": "Phantas (в т. ч. S1 Pro)",
+  "sources": [
+   "https://www.therobotreport.com/gausiums-cleaning-robots-brings-in-50m-for-global-expansion/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "gausium--scrubber-50": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "gausium",
+  "description": "Бестселлер с 2018 года; серия",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "gausium--scrubber-50",
+  "name": "Scrubber 50",
+  "sources": [],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "gausium--scrubber-75": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "gausium",
+  "description": "Первый выпущенный робот компании, в 2017 году; серия",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "gausium--scrubber-75",
+  "name": "Scrubber 75",
+  "sources": [],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "gausium--sweeper-111": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "gausium",
+  "description": "В каталоге, по данным 2024 года",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "gausium--sweeper-111",
+  "name": "Sweeper 111",
+  "sources": [],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "gausium--vacuum-40": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "gausium",
+  "description": "В каталоге, по данным 2024 года",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "gausium--vacuum-40",
+  "name": "Vacuum 40",
+  "sources": [],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "gecko-robotics--cantilever": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "gecko-robotics",
+  "description": "Программная ИИ-платформа принятия решений для данных роботов.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "gecko-robotics--cantilever",
+  "name": "Cantilever",
+  "sources": [
+   "https://www.goodwinlaw.com/en/news-and-events/news/2025/06/announcements-technology-goodwin-advises-gecko-robotics"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
+ "gecko-robotics--komodo": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "gecko-robotics",
+  "description": "Робот для оценки состояния палубных покрытий, используется в проекте с ВМС США.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "gecko-robotics--komodo",
+  "name": "Komodo",
+  "sources": [],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
+ "gecko-robotics--toka": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "gecko-robotics",
+  "description": "Линейка магнитных ползающих роботов для ультразвукового контроля стали. Модели по источнику: Toka 3, Toka 4, Toka 4 GZ, Toka Flex, Monarch.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "gecko-robotics--toka",
+  "name": "Toka",
+  "sources": [
+   "https://quantlogix.ai/private-company/gecko-robotics"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
  "general-autonomy--param": {
   "categories": [
    "other"
@@ -1557,6 +2159,60 @@
   ],
   "stage": "serial",
   "updated": "2026-11-16"
+ },
+ "hausbots--hb1": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "hausbots",
+  "description": "Более ранняя модель, использовалась при обследовании бетонных резервуаров-метантенков (digester tanks).",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "hausbots--hb1",
+  "name": "HB1",
+  "sources": [
+   "https://mfe-is.com/product/hausbots-hb2/"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
+ "hausbots--hb2": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "hausbots",
+  "description": "В продаже. Для визуального осмотра и базовых ультразвуковых замеров, полезная нагрузка 6 кг, сосуды от 1 м в диаметре.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "hausbots--hb2",
+  "name": "HB2",
+  "sources": [
+   "https://hausbots.com/page/2/"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
+ },
+ "hausbots--hb3": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "hausbots",
+  "description": "Куплен клиентами (в т.ч. WJE, США). Нагрузка 25 кг, сканирование и картирование коррозии, усилие прижима 100 кгс, минимальный проём для входа 575 мм.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "hausbots--hb3",
+  "name": "HB3",
+  "sources": [
+   "https://alphageouk.com/products/hausbots-hb3"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
  },
  "hexagon-robotics--aeon": {
   "categories": [
@@ -1824,6 +2480,31 @@
   ],
   "stage": "unknown",
   "updated": "2026-11-22"
+ },
+ "matic--matic-robot-vacuum-mop": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "matic",
+  "description": "Серийный робот-пылесос с функцией мытья пола, продается с ноября 2024 г. Оснащен пятью встроенными камерами и голосовым управлением Matic Cues. Единственный продукт компании по данным fobi.com (single-SKU).",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "matic--matic-robot-vacuum-mop",
+  "name": "Matic Robot Vacuum + Mop",
+  "price": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "source": "https://www.entrepreneur.com/building-a-business/he-left-google-to-fix-a-really-stupid-household-product-the-delightful-solution-has-generated-20-million-in-revenue",
+   "usd": 1495.0,
+   "value": 1495.0
+  },
+  "sources": [
+   "https://www.entrepreneur.com/building-a-business/he-left-google-to-fix-a-really-stupid-household-product-the-delightful-solution-has-generated-20-million-in-revenue"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
  },
  "matternet--m3": {
   "categories": [
@@ -2569,6 +3250,42 @@
   ],
   "stage": "serial",
   "updated": "2026-11-23"
+ },
+ "puralink--ferret": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "puralink",
+  "description": "Модульный автономный робот для инспекции труб: длина 40 см, толщина 150 мм, пробег до 1 км за один автономный заход, работает в трубах от DN150. Версия Alpha 2 расширяет работу в малых и крупных трубах.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "puralink--ferret",
+  "name": "Ferret",
+  "sources": [
+   "https://flowntro.com/companies/puralink"
+  ],
+  "stage": "pilot",
+  "updated": "2026-11-30"
+ },
+ "puralink--puralinkos": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "puralink",
+  "description": "Облачная платформа данных для роботов Ferret.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "puralink--puralinkos",
+  "name": "PuralinkOS",
+  "sources": [
+   "https://flowntro.com/companies/puralink"
+  ],
+  "stage": "pilot",
+  "updated": "2026-11-30"
  },
  "puralink--robot-dlya-inspektsii-trub": {
   "categories": [
@@ -3900,12 +4617,30 @@
   "stage": "unknown",
   "updated": "2026-11-22"
  },
+ "viabot--runo": {
+  "categories": [
+   "cleaning"
+  ],
+  "company_id": "viabot",
+  "description": "Предыдущее поколение робота. Прототип представлен в 2021 году.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "floor"
+  ],
+  "id": "viabot--runo",
+  "name": "RUNO",
+  "sources": [
+   "https://lifestyle.middletownlifemagazine.com/story/693234/viabot-announces-24m-series-a-to-scale-precision-outdoor-commercial-property-care/"
+  ],
+  "stage": "prototype",
+  "updated": "2026-11-30"
+ },
  "viabot--viabot-one": {
   "categories": [
    "cleaning"
   ],
   "company_id": "viabot",
-  "description": "Платформа для автономной уборки открытых территорий торговых центров, коммерческих объектов и кампусов.",
+  "description": "Самозаряжающаяся и самоопорожняющаяся трёхколёсная уличная платформа-уборщик. Работает у клиентов, обслуживает 25 млн кв. футов коммерческой недвижимости в восьми штатах США. Автоматическая смена инструментов и горячая замена аккумуляторов для работы 12–24 часа, собирает мусор размером до 10 дюймов.",
   "first_seen": "2026-11-24",
   "focus": [
    "floor"
@@ -3913,10 +4648,11 @@
   "id": "viabot--viabot-one",
   "name": "Viabot One",
   "sources": [
-   "https://roboticsandautomationnews.com/2026/11/24/viabot-expands-autonomous-outdoor-cleaning-operations-across-eight-us-states/107588/"
+   "https://roboticsandautomationnews.com/2026/11/24/viabot-expands-autonomous-outdoor-cleaning-operations-across-eight-us-states/107588/",
+   "https://pulse2.com/viabot-raises-24-million-series-a/"
   ],
   "stage": "serial",
-  "updated": "2026-11-24"
+  "updated": "2026-11-30"
  },
  "viam--launchpad": {
   "categories": [
