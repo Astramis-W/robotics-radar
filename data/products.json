@@ -458,16 +458,17 @@
    "logistics"
   ],
   "company_id": "autostore",
-  "description": "",
+  "description": "Роботизированная складская система AutoStore.",
   "first_seen": "2026-11-27",
   "focus": [],
   "id": "autostore--autostore",
   "name": "AutoStore",
   "sources": [
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSTI0X05qR3hJb1luRk9NdnNWSWlIRUo5RTY4bXhsS3hKQTF1WXJQeFJFMXhqOEZWZFpVUTJUVWRiYVpWamp6WDhvUXJBdkV0UTF2bmt1ZWdQRUhNN09UTmVCMUxBd21PSHlwaHMwaFJjNC1VTzBxSzV0QUFxcm5jSndsc2NiUGpDOXdkWHVGZjVKZw?oc=5"
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSTI0X05qR3hJb1luRk9NdnNWSWlIRUo5RTY4bXhsS3hKQTF1WXJQeFJFMXhqOEZWZFpVUTJUVWRiYVpWamp6WDhvUXJBdkV0UTF2bmt1ZWdQRUhNN09UTmVCMUxBd21PSHlwaHMwaFJjNC1VTzBxSzV0QUFxcm5jSndsc2NiUGpDOXdkWHVGZjVKZw?oc=5",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnkxQTRORjFEZEp5S1k4SE1UdHE1MHppR0otVEpKU0hhUWhtSS1tRWhFQkFlaml1N0JxM3RDOXZiM08yaDgybE14SVJXLWxTaVFFWFVtUG9HZVRMa3dSaWxTNFdQMEJrV1EtQkVRRHBwUEhSaGVqZU1OY2RXYVV1U21sY3JtZTRhOWFGNGE4Tld1dnkydEc3bmF0VDNZeTlua3lr?oc=5"
   ],
   "stage": "serial",
-  "updated": "2026-11-27"
+  "updated": "2026-11-30"
  },
  "bentic--jupiter": {
   "categories": [
@@ -588,6 +589,23 @@
   ],
   "stage": "prototype",
   "updated": "2026-11-27"
+ },
+ "boston-dynamics--mobed": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "boston-dynamics",
+  "description": "Роботизированная платформа, выпущенная серийно.",
+  "first_seen": "2026-11-30",
+  "focus": [],
+  "id": "boston-dynamics--mobed",
+  "name": "MobED",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kUG5VNkw5QkdwMExFUTF5QlMtZGQyd2Z2UHJKRGI3akhZcFRhTkNkTEdQUDZQTGVQc2tGZHd0MFZZWnhQVnUtd19ydDZ6Y0lyc0h5YlRPZF9aSlNXNTZ6bXliblRsZU00cG9YYldibk1LTVpLVHc?oc=5",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV2pfWEhyLWE4SXp2RUZyd2xfNXowQVRGcGFybjdvV1N5M3c2WHM3aFJ0aU5ldzZacEs2MWFOVFdDdXdrYWtmbXZUT1BYajRFNTVDamdzekZSMVlpbjB4OVVkUkhQTVFsUF9kVll6WjhndS1MdFNIYk0yb29lNW5wck1B0gGWAUFVX3lxTE85aHhORUdfU0duUWloTFpaYmJNQ0JrYmhWUEU5MjJ2YlhnY3RiR1l4N3JCeVZvN1U4U1FveUNEcmc4NzJwa0dfNlhEa0lnQ2hTLW5kV1FodG9JWFZhWTF5UDFGbUVIMzViVlBTNFVsdEhsRmg1UDFnV0FDRjQ3M2ZQcm5FZ3B5RFZSenpyVjFIMmNGLVFEUQ?oc=5"
+  ],
+  "stage": "serial",
+  "updated": "2026-11-30"
  },
  "boston-dynamics--spot": {
   "categories": [
@@ -2552,6 +2570,24 @@
   "stage": "serial",
   "updated": "2026-11-23"
  },
+ "puralink--robot-dlya-inspektsii-trub": {
+  "categories": [
+   "inspection"
+  ],
+  "company_id": "puralink",
+  "description": "Робот для инспекции внутренних поверхностей труб.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "puralink--robot-dlya-inspektsii-trub",
+  "name": "Робот для инспекции труб",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlhndkhkOTZOSE96NVplclE5cGR0Z09Nc2tJY2V3Qm5hNC1FQzR1anZyb0ZPNHN2d3kxbVFtdjlYNmo2SGdTOGhSRE9SWXNDWkI5ZEJkcDZ4X0RGSGMxTnlnM2pDTnFLVDNzX1Fuay1kS3ozZ0R3cGlxTF9YRUFxVjhId0JtOFBNMmNkSFZGWFZleXpSVXB4WDJxTXRnbU5QN084?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-11-30"
+ },
  "qysea--fifish-e-go": {
   "categories": [
    "marine",
@@ -3768,10 +3804,12 @@
   "id": "ubtech--walker-s3",
   "name": "Walker S3",
   "sources": [
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHVfWUx5cXVDN1ZzODRlNVdhR1huaGM1SEdTSGo5UFlMWDY5dXpYaElNU2V3cXBNMk1tcWktM0R0UW9VLWlrVU01STloa1RHS0xqM3hmLWVXQTFia0U2MC1PQ1BNWVJxdUFtZFRJT0lsT2xOa1RjTGRrV1NUNTlZaDI1d3BqQUYwS0FIc0xfSjc?oc=5"
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHVfWUx5cXVDN1ZzODRlNVdhR1huaGM1SEdTSGo5UFlMWDY5dXpYaElNU2V3cXBNMk1tcWktM0R0UW9VLWlrVU01STloa1RHS0xqM3hmLWVXQTFia0U2MC1PQ1BNWVJxdUFtZFRJT0lsT2xOa1RjTGRrV1NUNTlZaDI1d3BqQUYwS0FIc0xfSjc?oc=5",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUVZVVo2MXRCeUFtZDVwWTV3Q3laREpNZS1JaE1jTndpcERFSWN6eHVnVzNOU0pBeXJEMGZWYll4X0I5SkxIaklYYUNWSWlScEFrRGZzTXZkQ3FyUHBJZnZwSHhFVncwMmxScXl2cnZicS03UkVqRE91QldYU21pZW9Oc0pZaGxndUd0TFpKOGROeXhQNUFv0gGXAUFVX3lxTFBZRVlVWjYxdEJ5QW1kNXBZNXdDeVpESk1lLUloTWNOd2lwREVJY3p4dWdXM05TSkF5ckQwZlZiWXhfQjlKTEhqSVhhQ1ZJaVJwQWtEZnNNdmRDcXJQcElmdnBIeEVWdzAybFJxeXZydmJxLTdSRWpET3VCV1hTbWllb05zSllobGd1R3RMWko4ZE55eFA1QW8?oc=5",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekl1djNTMk9BYVEzcklFVGZpT2gzVUUtOU9MTjExb3NIczZoUUk4N1FHSWxFZy04dnlBdkFMd0M1VkJXQ2wtanpuZHNubVFoQU5sRzM3S0RaSjVhWE9WQnY0cWZKUExUWHlFSzdGbUExdHRocXNJMUx4U005d0U1b01VaFI2NmE4MU84LWVQXzFPN3hRbkVfUm1kTzlWWkpKU2c?oc=5"
   ],
   "stage": "unknown",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "uc-berkeley--robosimstudio": {
   "categories": [
@@ -4086,14 +4124,14 @@
   "id": "xpeng--iron",
   "name": "Iron",
   "sources": [
-   "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/",
    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ3FpUzdYdnhTY2FKd2hMZkYxSC1XNDlMb0V3MjlHdVh3MzFOU2hBcl96OEJ3aG1tWEhRdjBJME5sV2xlWk5PUUVHOTFNTHhHMHEweTlEX3RBa3llR1ppTlluVDBoN3BlQjcyQzNFU2NmVzhqczRMWWZjWm9GMDNKM2U2azM3M2l6a3NaTzVIVnNVNXFDX0lkVXdLdkxhS2ZFcW5JWmlja0VHRm1uXzBSREpRbTZPc3QxWFVRNW9VTW5Kd2JlVnRJVFVfamJwV1Zfb0VqSVZFbFBmanFM0gHiAUFVX3lxTE5haDFvWmJ1NTAyVzZlUV9waWxtckZTTFd2ODlWQUFCNHhaSURYLWlSNlFnb0NpbThXcjVoaW5CNEtJRXBnRnZ4MTBka1JkaE9uaFJ0am55RlpjZkQzbVlpbWUyTWlnY1RhbTlhc0tXS0Jfd2tZaXhKa1lqV1RfSldjeC11LTZEWVBIN0Jpam1MZ3gyb09aNDdpYk9xZERGNkdpUUdpblpvSGFwZkpQalFKNkRfeERneDVFempoODJpRlBZUmhuTjlfWHdxVU9ZSHp0cFh0d29vMWVURDRwLXh2RUE?oc=5",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXJMRDJrQVo1NUhYWTZJcl9YY0ozTUc4a1AtQ0QybnoycUhqY1o4aEI3NERMaF85NjM1WXdPTDZSejFIck9SZGNLblFnZ2tyUl9wb3lJZ3dEelQ0Rm1ZODJxaXo1WW1LSHhVVTNyMnpYWDgwZVFMck1lTmZLQUlMMlV1Q0UzUTJ4ZDRwQjdjQ2kzZGpCcFhSLUdJMHFvVEJ4NlhJSFB3?oc=5",
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2Q4MTg1dWVOZWxEM3VWS3dFakZTVlBzamJRMHdTTkJaUHUwVlRzeUZfRmFnN250NHVDTHRFNzZxWjRfTWctRDBTSEdzeS1rbF9yV2lKTlRUTERZcmRseHhCWXNNSDI1MzZuc2haLWJfWFZ2bC0xMm93bUNJbkE1WURBelpKbFhaTjlUWnBBTzJJRVAtSDBMLThzWWlTeTJWbVE?oc=5",
-   "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sYmJkRFI0X3gtYi0wbmpZX3UySTlNY1B4eEFBZm1HaGh2MzBwOFFhWHI4U0Z4Wmt1Y1hIQU1ZMzJKbG83V2I0d1Zn?oc=5"
+   "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sYmJkRFI0X3gtYi0wbmpZX3UySTlNY1B4eEFBZm1HaGh2MzBwOFFhWHI4U0Z4Wmt1Y1hIQU1ZMzJKbG83V2I0d1Zn?oc=5",
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMmd0Z3RDWGVlSlpJTGIxZWxqOTgwcEhlNFROeDNUQWZjZXBZTF9OQlBWN1I4MzdTcnY5czhCenZ6WGZJWTRZaU5BOWVXUjVNVE8tYlVvNTN0aEQzX1lteTVweEd3c3QzeFF0SG9yUlJlSm05aWUyNGotOWxOMWZjRHExLVhFUDNEaEVwaFBXNEVPQzlMemZsQl83YWQxNzh4UUJTQXZtWm9Jak9TcjlJVzU3UG5WSkJRbHZBY1dqWWY1MWxvbVpVZ09hR1lfYkdOSWRZRm93?oc=5"
   ],
-  "stage": "prototype",
-  "updated": "2026-11-29"
+  "stage": "serial",
+  "updated": "2026-11-30"
  },
  "xpeng--worldgpt": {
   "categories": [

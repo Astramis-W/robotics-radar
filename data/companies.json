@@ -814,7 +814,8 @@
  },
  "autostore": {
   "aliases": [
-   "Plexus"
+   "Plexus",
+   "Maersk"
   ],
   "categories": [
    "logistics"
@@ -826,7 +827,7 @@
   "id": "autostore",
   "name": "AutoStore",
   "origin": "seed",
-  "updated": "2026-11-28"
+  "updated": "2026-11-30"
  },
  "auvsi": {
   "aliases": [
@@ -1159,7 +1160,11 @@
    "Hyundai Motor Group",
    "Hyundai Atlas",
    "Хёндай",
-   "Бостон Дайнамикс"
+   "Бостон Дайнамикс",
+   "Хёндэ",
+   "현대자동차그룹",
+   "Kia",
+   "Hyundai Motor and Kia"
   ],
   "categories": [
    "humanoid",
@@ -1182,7 +1187,7 @@
    "value": 136000000000.0,
    "year": 2026
   },
-  "updated": "2026-11-27"
+  "updated": "2026-11-30"
  },
  "bot-auto": {
   "aliases": [],
@@ -2038,6 +2043,18 @@
    "usd": 1450000000.0,
    "value": 1450000000.0
   }
+ },
+ "ekoscan": {
+  "aliases": [],
+  "categories": [],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-11-30",
+  "focus": [],
+  "id": "ekoscan",
+  "name": "Ekoscan",
+  "origin": "news",
+  "updated": "2026-11-30"
  },
  "elimpus": {
   "aliases": [
@@ -3065,7 +3082,7 @@
   "id": "hexagon-robotics",
   "name": "Hexagon Robotics",
   "origin": "news",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "hhla-sky": {
   "aliases": [
@@ -3376,6 +3393,25 @@
   "name": "Invert Robotics",
   "origin": "seed",
   "updated": "2026-11-16"
+ },
+ "jd-logistics": {
+  "aliases": [],
+  "categories": [
+   "logistics"
+  ],
+  "country": "CN",
+  "description": "Логистическое подразделение JD.com.",
+  "first_seen": "2026-11-30",
+  "focus": [],
+  "id": "jd-logistics",
+  "name": "JD Logistics",
+  "origin": "news",
+  "robots_deployed": {
+   "as_of": "2026-11-29",
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVS1QWDd0S3pKWVo1ZDdKbjR2OEtydWlKQjlleWFIN3FoRlBHWmVBWDU0Nml4T0s1Yk9fZEMxSng4VldFekxianF6VWU2MFlpUmJjMDVfOUxaeXN1Yl8za1dxWDgtbkpSWUI1Z3Vpd0E4TzF2Ym5tVWRNNW5fcFFxa3gtS05rSEg0SUQzdHZmd1JDbjNxdkZpWG9sX3Q4aWd1NTU4Q2M3V0NTbnB1ei1TNg?oc=5",
+   "value": 700
+  },
+  "updated": "2026-11-30"
  },
  "jireh-industries": {
   "aliases": [],
@@ -5006,6 +5042,20 @@
   "origin": "seed",
   "updated": "2026-11-16"
  },
+ "physical-intelligence": {
+  "aliases": [],
+  "categories": [
+   "components"
+  ],
+  "country": "US",
+  "description": "Разработчик ИИ-моделей для роботов.",
+  "first_seen": "2026-11-30",
+  "focus": [],
+  "id": "physical-intelligence",
+  "name": "Physical Intelligence",
+  "origin": "news",
+  "updated": "2026-11-30"
+ },
  "physicl": {
   "aliases": [],
   "categories": [
@@ -5260,6 +5310,33 @@
   },
   "website": "https://www.pudurobotics.com"
  },
+ "puralink": {
+  "aliases": [
+   "Puralink"
+  ],
+  "categories": [
+   "inspection"
+  ],
+  "country": "AU",
+  "description": "Разработчик роботов для инспекции трубопроводов.",
+  "first_seen": "2026-11-30",
+  "focus": [
+   "tank"
+  ],
+  "id": "puralink",
+  "last_round": {
+   "as_of": "2026-11-30",
+   "currency": "AUD",
+   "investors": [],
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNU44REpBY0FNV3ZwUnFpYy1XN0kxYTFmOF9QYWZ6SkJSNy1TQVBNNTJ3cDVWR0Mwb1BKOWozcXU5V3V3c19taWhPOU9kcjR5YWU4N0lnd1YtcmtpaE5zTzRuV1YwYlVBS19COV9FdDRJSnJUeW96U19EbjFVNUF5d3ZMTVI0UzFfQjIxUEpQU19TZjlGM0E0Szc1VzRpYXFMT0IySzRlMFphNE5FMnJ5YVlRNzJ4Zw?oc=5",
+   "type": "unknown",
+   "usd": 4253102.11,
+   "value": 6400000.0
+  },
+  "name": "Puralink",
+  "origin": "news",
+  "updated": "2026-11-30"
+ },
  "qlayers": {
   "aliases": [],
   "categories": [
@@ -5494,6 +5571,34 @@
   "origin": "news",
   "updated": "2026-11-17"
  },
+ "ripik-ai": {
+  "aliases": [
+   "Ripik.ai"
+  ],
+  "categories": [
+   "manufacturing",
+   "components"
+  ],
+  "country": "",
+  "description": "Разработчик ИИ машинного зрения для фабрик.",
+  "first_seen": "2026-11-30",
+  "focus": [],
+  "id": "ripik-ai",
+  "last_round": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "investors": [
+    "Gaja Capital"
+   ],
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvadIBmAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvaQ?oc=5",
+   "type": "series_b",
+   "usd": 14000000.0,
+   "value": 14000000.0
+  },
+  "name": "Ripik.ai",
+  "origin": "news",
+  "updated": "2026-11-30"
+ },
  "robbyant": {
   "aliases": [
    "Ant Group"
@@ -5508,7 +5613,7 @@
   "id": "robbyant",
   "name": "Robbyant",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-11-30"
  },
  "robco": {
   "aliases": [
@@ -5882,7 +5987,7 @@
   "id": "samsung",
   "name": "Samsung",
   "origin": "news",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "sanctuary-ai": {
   "aliases": [],
@@ -6459,6 +6564,32 @@
   "origin": "news",
   "updated": "2026-11-19"
  },
+ "swan-robotics": {
+  "aliases": [
+   "스완로보틱스"
+  ],
+  "categories": [
+   "humanoid",
+   "manufacturing"
+  ],
+  "country": "KR",
+  "description": "Стартап из лаборатории Кукмин университета.",
+  "first_seen": "2026-11-30",
+  "focus": [],
+  "id": "swan-robotics",
+  "last_round": {
+   "as_of": "2026-11-30",
+   "currency": "KRW",
+   "investors": [],
+   "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85ak9QaHU4aDFVMTkwV1dSOHBxUGc1ODYtVU94dkd4QklpckducW5fZTJRMFoyQjNoZHlKVVJpdW5sZnRGb2R4TnNkemZYSXVHZlp0RWs5SXEzWTQ?oc=5",
+   "type": "unknown",
+   "usd": 1873667.55,
+   "value": 2500000000.0
+  },
+  "name": "Swan Robotics",
+  "origin": "news",
+  "updated": "2026-11-30"
+ },
  "swescan": {
   "aliases": [
    "Swescan"
@@ -6951,7 +7082,8 @@
  },
  "ubtech": {
   "aliases": [
-   "UBTECH Robotics"
+   "UBTECH Robotics",
+   "Walker S3"
   ],
   "categories": [
    "humanoid",
@@ -6964,7 +7096,7 @@
   "id": "ubtech",
   "name": "UBTech",
   "origin": "seed",
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "uc-berkeley": {
   "aliases": [
@@ -7579,7 +7711,7 @@
   },
   "name": "XPeng",
   "origin": "news",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "valuation": {
    "as_of": "2026-11-23",
    "currency": "USD",
