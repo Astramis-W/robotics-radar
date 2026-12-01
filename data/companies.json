@@ -134,6 +134,22 @@
   "updated": "2026-11-30",
   "website": "https://www.adlatus.eu/en/"
  },
+ "aero-robotics-innovation": {
+  "aliases": [
+   "Aero Robotics"
+  ],
+  "categories": [
+   "components"
+  ],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "aero-robotics-innovation",
+  "name": "Aero Robotics Innovation",
+  "origin": "news",
+  "updated": "2026-12-01"
+ },
  "aerodata": {
   "aliases": [
    "Aerodata AG"
@@ -271,7 +287,9 @@
  },
  "agility-robotics": {
   "aliases": [
-   "Agility"
+   "Agility",
+   "AGLT",
+   "Agility Robotics (NASDAQ:AGLT)"
   ],
   "categories": [
    "humanoid",
@@ -282,9 +300,18 @@
   "first_seen": "2026-11-16",
   "focus": [],
   "id": "agility-robotics",
+  "last_round": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "investors": [],
+   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVGZhbVhSNnhHdW54S28xSkN6RF90SHJOYW9XQlFCcG9MUUk0bWRvZEVhaEp6TlJ2M2c3aFluYWZSV2pqTzdwMC1TQ2lwUEF0bmNQVUwyV1VSYncwM04xZHM0TkROSlJ5dENtSV90N2FlRVZOUVQ4Y0ZaUzZzT3BndnN2WHdocktkRzQ4ZC1JeDNJS2VUczdTcXdxbXFFaWo2Mnk2bGtSQ2lDeXRxcjM4a2NGNUd6d3FUQ0tDS2dEVWxnMU96RkNlbDFsU3JhZV9CY2pKRjNoQnJfZmZLT3NwMA?oc=5",
+   "type": "unknown",
+   "usd": 465000000.0,
+   "value": 465000000.0
+  },
   "name": "Agility Robotics",
   "origin": "seed",
-  "updated": "2026-11-27"
+  "updated": "2026-12-01"
  },
  "agilox": {
   "aliases": [
@@ -311,7 +338,7 @@
    "source": "https://www.therobotreport.com/rockwell-automation-acquiring-mobile-robot-maker-agilox/",
    "value": 2500
   },
-  "updated": "2026-11-24"
+  "updated": "2026-12-01"
  },
  "agri-spray": {
   "aliases": [
@@ -656,17 +683,17 @@
   "focus": [],
   "id": "apricity",
   "last_round": {
-   "as_of": "2026-11-24",
+   "as_of": "2026-11-30",
    "currency": "USD",
    "investors": [],
-   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWHgyNXM5MXlXWUlwVDBRS2t1MWVFWXYycFV5VEVXaXR3LThKem1DeUoxVkNDM1hreGFLcEhKNnBZMUZGU3EzM1JvYVBJa29lWmVNNFlTN1MtZEtJTFctQWRzOXdDRllRcGt0Wk9UWTFHa3UzcnNoalEyeWlkSy0tRXIxQmhnVzc4R2JGVTdIckc2dmkyT3RDcl9ncDlWQ0ZiNmppMGVsNVVpQ1d4S3RNS3NOTzBoUUFfMFRHM29TVU1xRGVWQ19Z?oc=5",
-   "type": "series_a",
+   "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yLUlSdTJqaWF6M3BiYWJaV3RmclVZenJVT2pGdl9IRlB4Y3lVZWlHR2kxbnZGcnNhUDAzTl94OG81aWhPRjJSNWxRUjYxMXVpbDNXa1ZkVFhCakhXVVcxQ2tXekxLSi1TLXhxWEZ1QUk?oc=5",
+   "type": "unknown",
    "usd": 16100000.0,
    "value": 16100000.0
   },
   "name": "Apricity",
   "origin": "news",
-  "updated": "2026-11-24"
+  "updated": "2026-12-01"
  },
  "aquiline-drones": {
   "aliases": [
@@ -1280,7 +1307,9 @@
    "Хёндэ",
    "현대자동차그룹",
    "Kia",
-   "Hyundai Motor and Kia"
+   "Hyundai Motor and Kia",
+   "현대자동차",
+   "기아"
   ],
   "categories": [
    "humanoid",
@@ -1303,7 +1332,7 @@
    "value": 136000000000.0,
    "year": 2026
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
  },
  "bot-auto": {
   "aliases": [],
@@ -1891,6 +1920,29 @@
   "origin": "news",
   "updated": "2026-11-24"
  },
+ "digua-robotics": {
+  "aliases": [],
+  "categories": [],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "digua-robotics",
+  "last_round": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "investors": [
+    "Kailian Capital"
+   ],
+   "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zZFRYX1ZXTzJSZ0JKTl96SXduZnJ3eUZyWXQwcWpXd0tlcDZwNVVYQkFaU1JmVnlFWFc0clNyQW9BcU9GZXJjYmp2RlQzR0R0ejB3?oc=5",
+   "type": "series_c",
+   "usd": 400000000.0,
+   "value": 400000000.0
+  },
+  "name": "Digua Robotics",
+  "origin": "news",
+  "updated": "2026-12-01"
+ },
  "disney": {
   "aliases": [
    "Walt Disney"
@@ -1913,7 +1965,9 @@
    "DJI Technology",
    "ДЖИ",
    "Da-Jiang Innovations",
-   "DJI Innovations"
+   "DJI Innovations",
+   "DJI Enterprise",
+   "大疆"
   ],
   "categories": [
    "aerial",
@@ -1926,7 +1980,7 @@
   "id": "dji",
   "name": "DJI",
   "origin": "seed",
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
  },
  "doomdoom": {
   "aliases": [],
@@ -1941,6 +1995,22 @@
   "name": "DoomDoom",
   "origin": "news",
   "updated": "2026-11-17"
+ },
+ "doordash": {
+  "aliases": [
+   "DoorDash Labs"
+  ],
+  "categories": [
+   "delivery"
+  ],
+  "country": "US",
+  "description": "Платформа доставки еды и товаров",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "doordash",
+  "name": "DoorDash",
+  "origin": "news",
+  "updated": "2026-12-01"
  },
  "draganfly": {
   "aliases": [
@@ -2068,6 +2138,20 @@
   "name": "Dusty Robotics",
   "origin": "seed",
   "updated": "2026-11-16"
+ },
+ "dxr": {
+  "aliases": [],
+  "categories": [
+   "inspection"
+  ],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "dxr",
+  "name": "DXR",
+  "origin": "news",
+  "updated": "2026-12-01"
  },
  "dynamic-creatures": {
   "aliases": [
@@ -2256,7 +2340,7 @@
   "id": "emag",
   "name": "EMAG",
   "origin": "news",
-  "updated": "2026-11-29"
+  "updated": "2026-12-01"
  },
  "embention": {
   "aliases": [],
@@ -2275,7 +2359,8 @@
  },
  "embo": {
   "aliases": [
-   "Embo"
+   "Embo",
+   "Embo Robotics"
   ],
   "categories": [
    "components",
@@ -2287,17 +2372,19 @@
   "focus": [],
   "id": "embo",
   "last_round": {
-   "as_of": "2026-11-28",
+   "as_of": "2026-11-30",
    "currency": "USD",
-   "investors": [],
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2lqQlhlRHFGbHdncGpUY1dpaGZtMmNWQlhiT2hrWFF6WXEyd252NVVaOVJaejc2WHJ4c3RIVVJDWHFrT1ZsaWpKX3R0S1liRkZoWjcyQkdjQUcyck9CcDZxSzV5MmNBc2VIX2I5cnFzY2pCckZQZ1UwRTRYN0luNGtDb0lqeXdwaWxWMXhJYlRhaXM3RU8xTnVFUWJIRmJXSmhERkp2d1RPNzZxQV9BM25CSG9LZGc?oc=5",
+   "investors": [
+    "Andreessen Horowitz"
+   ],
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGN6cFlDVERqaExqVmJuQ2FZS2lfNGZFMjgwMTZRWHRtTUQ0eWpiS2Jrb3N5NXpkckJyOTlMTi04aDllR1VZRGp5YmJmSS1NbWdmeWM1eWZ1eWJrWmZTbkI2QlBvR0lhaml4Zk1wYi1qMGNCYUVST0lJNnZZcXF5aU1QVmNOc1BfMVJIMkNrZG50ZjdMeXdXazdyS3JGMExsLUN6dUJMX0paSDg?oc=5",
    "type": "seed",
    "usd": 110000000.0,
    "value": 110000000.0
   },
   "name": "Embo",
   "origin": "news",
-  "updated": "2026-11-28"
+  "updated": "2026-12-01"
  },
  "emesent": {
   "aliases": [],
@@ -2313,6 +2400,29 @@
   "name": "Emesent",
   "origin": "seed",
   "updated": "2026-11-16"
+ },
+ "enact-intelligence": {
+  "aliases": [],
+  "categories": [
+   "components"
+  ],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "enact-intelligence",
+  "last_round": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "investors": [],
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTRFY1U0NG5ueHZXd081ZDhpNmtEVkRmUTRxbWp0Yy1iQU9zbDBBVUZKSGdlVDZaTW9KaW1fUjN5OXBhSW5sNG5IVDBvOXJzb2ZoZDNneDFzYklKWG5oRXNJelZ4YnBJWDNzaVY5b0dQeGZfRENtZDdLQ3c4ZTREdENIbHIxV2pIWTdodkVYRDZndw?oc=5",
+   "type": "unknown",
+   "usd": 30000000.0,
+   "value": 30000000.0
+  },
+  "name": "Enact Intelligence",
+  "origin": "news",
+  "updated": "2026-12-01"
  },
  "engineai": {
   "aliases": [
@@ -2410,7 +2520,22 @@
   "id": "everdrone",
   "name": "Everdrone",
   "origin": "news",
-  "updated": "2026-11-29"
+  "updated": "2026-12-01"
+ },
+ "everstar": {
+  "aliases": [],
+  "categories": [
+   "manufacturing",
+   "construction"
+  ],
+  "country": "",
+  "description": "Компания, основанная в 2024 году, развивает ИИ и роботизированное производство для ядерных проектов.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "everstar",
+  "name": "Everstar",
+  "origin": "news",
+  "updated": "2026-12-01"
  },
  "exotec": {
   "aliases": [
@@ -2491,11 +2616,14 @@
    "Faraday Future Intelligent Electric",
    "FFAI",
    "Faraday Robotics",
-   "Faraday"
+   "Faraday",
+   "FF EAI Robotics Ecosystem",
+   "FFR"
   ],
   "categories": [
    "delivery",
-   "components"
+   "components",
+   "service"
   ],
   "country": "US",
   "description": "",
@@ -2512,7 +2640,7 @@
    "value": 2300000.0,
    "year": null
   },
-  "updated": "2026-11-29"
+  "updated": "2026-12-01"
  },
  "faresin": {
   "aliases": [],
@@ -2550,7 +2678,10 @@
    "FFR",
    "FFAI"
   ],
-  "categories": [],
+  "categories": [
+   "components",
+   "service"
+  ],
   "country": "US",
   "description": "Робототехническая экосистема, связанная с Faraday Future.",
   "first_seen": "2026-11-17",
@@ -2566,7 +2697,7 @@
    "value": 2300000.0,
    "year": null
   },
-  "updated": "2026-11-29"
+  "updated": "2026-12-01"
  },
  "ff-eai-robotics-ecosystem": {
   "aliases": [
@@ -3201,6 +3332,22 @@
   "origin": "news",
   "updated": "2026-11-16"
  },
+ "gorizont": {
+  "aliases": [
+   "Горизонт"
+  ],
+  "categories": [
+   "manufacturing"
+  ],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "gorizont",
+  "name": "Горизонт",
+  "origin": "news",
+  "updated": "2026-12-01"
+ },
  "green-aero": {
   "aliases": [],
   "categories": [
@@ -3526,6 +3673,21 @@
   "name": "Indrocorp Technologies",
   "origin": "news",
   "updated": "2026-11-26"
+ },
+ "infrabel": {
+  "aliases": [],
+  "categories": [
+   "aerial",
+   "inspection"
+  ],
+  "country": "BE",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "infrabel",
+  "name": "Infrabel",
+  "origin": "news",
+  "updated": "2026-12-01"
  },
  "innok-robotics": {
   "aliases": [
@@ -4317,6 +4479,21 @@
   "origin": "news",
   "updated": "2026-11-25"
  },
+ "manna": {
+  "aliases": [],
+  "categories": [
+   "aerial",
+   "delivery"
+  ],
+  "country": "IE",
+  "description": "Компания, развивающая доставку дронами.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "manna",
+  "name": "Manna",
+  "origin": "news",
+  "updated": "2026-12-01"
+ },
  "marut-drones": {
   "aliases": [
    "Braiin"
@@ -4430,6 +4607,33 @@
   "name": "Matternet",
   "origin": "news",
   "updated": "2026-11-17"
+ },
+ "maven-robotics": {
+  "aliases": [
+   "Maven Robotics"
+  ],
+  "categories": [
+   "logistics"
+  ],
+  "country": "US",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "maven-robotics",
+  "last_round": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "investors": [
+    "Jimco"
+   ],
+   "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMkZxUEZGYVc4QklfaXEtX3JaMi1TVU9Ca1pVZUsyeEI1aGpSNnlfSmVwRmUxWG9SeENoQXMyVlNOb25RQjBXY1JETjBqeHFxam0wUzMxQjliZVNNQ1pLV3JoM3A1UUtNaEdOVGZ4Tk1LeG81aHAxUWVuUFUyZzNtZTJYbUt1NG93LWwzUmZiZ2xsWFdKcWlGTEthVHA2R0Q0QWgzSGpaME1BVzVqcTJUUXd4NmY0Ul9rcWdJeHdDZVBxcUNJNmRhTDZ2dlpuZTF0YkRV?oc=5",
+   "type": "series_a",
+   "usd": 100000000.0,
+   "value": 100000000.0
+  },
+  "name": "Maven Robotics",
+  "origin": "news",
+  "updated": "2026-12-01"
  },
  "mayekawa": {
   "aliases": [],
@@ -4665,11 +4869,14 @@
  },
  "moskovskiy-innovatsionnyy-klaster": {
   "aliases": [
-   "МИК"
+   "МИК",
+   "Центральный детский магазин",
+   "ЦДМ"
   ],
   "categories": [
    "cleaning",
-   "delivery"
+   "delivery",
+   "service"
   ],
   "country": "RU",
   "description": "Кластер, создающий инфраструктуру для испытаний и внедрения робототехнических систем в городской среде.",
@@ -4678,7 +4885,7 @@
   "id": "moskovskiy-innovatsionnyy-klaster",
   "name": "Московский инновационный кластер",
   "origin": "news",
-  "updated": "2026-11-27"
+  "updated": "2026-12-01"
  },
  "multiway-robotics": {
   "aliases": [
@@ -5254,7 +5461,8 @@
    "Peppermint"
   ],
   "categories": [
-   "cleaning"
+   "cleaning",
+   "manufacturing"
   ],
   "country": "IN",
   "description": "Компания проектирует, производит и внедряет автономных роботов для коммерческой уборки полов и транспортировки материалов. Вышла из инкубатора IIT Bombay. Роботы работают на заводах, в больницах, аэропортах, торговых центрах, складах, отелях и университетах. Основные покупатели - компании по управл…",
@@ -5292,7 +5500,7 @@
    "year": 2025
   },
   "status": "active",
-  "updated": "2026-11-24"
+  "updated": "2026-12-01"
  },
  "percepto": {
   "aliases": [],
@@ -5591,6 +5799,27 @@
   },
   "website": "https://www.pudurobotics.com"
  },
+ "puma": {
+  "aliases": [
+   "Puma's"
+  ],
+  "categories": [
+   "logistics"
+  ],
+  "country": "",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "puma",
+  "name": "Puma",
+  "origin": "news",
+  "robots_deployed": {
+   "as_of": "2026-11-30",
+   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ1ZDNzJLZUZZUktLWTM0RGozeExsNktFWTdJRFJ3ZDdhM0pycVdtblZtcnhFeEFTU3V5eHdMNS1NNWh4VDV2al90bzNyQ0RXVXNpeFVGQ0VRamxZVU82UTFZYjA4aW5kbHE0Nm5MOE9xVWpFU3p0VXhzb0x0TnBJVTRtM0VGZTVrRHc?oc=5",
+   "value": 170
+  },
+  "updated": "2026-12-01"
+ },
  "puralink": {
   "aliases": [
    "Puralink",
@@ -5635,6 +5864,23 @@
    "value": 25000000.0
   }
  },
+ "purdue-university": {
+  "aliases": [
+   "Purdue"
+  ],
+  "categories": [
+   "aerial",
+   "agro"
+  ],
+  "country": "US",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "purdue-university",
+  "name": "Purdue University",
+  "origin": "news",
+  "updated": "2026-12-01"
+ },
  "qlayers": {
   "aliases": [],
   "categories": [
@@ -5650,6 +5896,27 @@
   "name": "Qlayers",
   "origin": "seed",
   "updated": "2026-11-16"
+ },
+ "qualia": {
+  "aliases": [],
+  "categories": [],
+  "country": "SE",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "qualia",
+  "last_round": {
+   "as_of": "2026-11-30",
+   "currency": "USD",
+   "investors": [],
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc3VhclRhV3pNQlpjOHQ5bFdMVW80c21EbTBVS1U5TlUtbEViX1d4ZjZtcWU3WGNpSjFhRUhvbXIzYjdsTWVYcEFVR2lWN0Z1WVNvbGJKUWJJV3NFbjkyeEg4eXl0eHhiU0VlUW91MkdfNnB6eGxaSlJFeWx2S3R6YkNDR2x2Y1VxS1FTUnZwQVNxd2F1N2Zz?oc=5",
+   "type": "unknown",
+   "usd": 9000000.0,
+   "value": 9000000.0
+  },
+  "name": "Qualia",
+  "origin": "news",
+  "updated": "2026-12-01"
  },
  "qysea": {
   "aliases": [
@@ -5695,7 +5962,7 @@
   "id": "rai-institute",
   "name": "RAI Institute",
   "origin": "news",
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
  },
  "raise": {
   "aliases": [],
@@ -5888,14 +6155,14 @@
    "investors": [
     "Gaja Capital"
    ],
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvadIBmAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvaQ?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc3FSdkhya2NMQjFhWUY3cUZsR2xmU1RXazkzZUpFTzNMUVM3YWhPYXZRcjBXMExsVFpVa0ZGNFhuMkF2OHdpdjVaaHBIeUlOWUpiSE4yelAwNDJnN3J5YmFiX2dKMmd0aFY2cDk2Y2FYc0VwMThrTDY1b2Q4U05MUnNLaExJT0k3MzBzUE0wVjZNOFNPX2Ew?oc=5",
    "type": "series_b",
    "usd": 14000000.0,
    "value": 14000000.0
   },
   "name": "Ripik.ai",
   "origin": "news",
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
  },
  "robbyant": {
   "aliases": [
@@ -6285,7 +6552,7 @@
   "id": "samsung",
   "name": "Samsung",
   "origin": "news",
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
  },
  "sanctuary-ai": {
   "aliases": [],
@@ -6428,7 +6695,7 @@
    "source": "https://roboticsandautomationnews.com/2026/11/19/serve-robotics-opens-its-physical-ai-technology-to-other-robot-companies/107358/",
    "value": 2000
   },
-  "updated": "2026-11-20"
+  "updated": "2026-12-01"
  },
  "severstal": {
   "aliases": [
@@ -6451,6 +6718,22 @@
   },
   "updated": "2026-11-26"
  },
+ "severstal-infokom": {
+  "aliases": [
+   "Северсталь-инфокома"
+  ],
+  "categories": [
+   "manufacturing"
+  ],
+  "country": "RU",
+  "description": "Центр промышленной роботизации при Северсталь-инфокоме",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "severstal-infokom",
+  "name": "Северсталь-инфоком",
+  "origin": "news",
+  "updated": "2026-12-01"
+ },
  "shenzhen": {
   "aliases": [
    "Shenzhen"
@@ -6467,6 +6750,22 @@
   "origin": "news",
   "updated": "2026-11-18"
  },
+ "siemens": {
+  "aliases": [
+   "Сименс"
+  ],
+  "categories": [
+   "logistics"
+  ],
+  "country": "DE",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "siemens",
+  "name": "Siemens",
+  "origin": "news",
+  "updated": "2026-12-01"
+ },
  "simplexity-robotics": {
   "aliases": [
    "Simplexity Robotics",
@@ -6481,23 +6780,21 @@
   "focus": [],
   "id": "simplexity-robotics",
   "last_round": {
-   "as_of": "2026-11-24",
+   "as_of": "2026-11-30",
    "currency": "USD",
-   "investors": [
-    "Ant Group"
-   ],
-   "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00V3AzaDNZNHRVVmhsel8tbzlzSjNUbHUxTFVWYUN6TkdZRHd0WmRvdnF6dUJrbzhpUWNNNzZsS25nSUlBRjN5MlNON3hJMDRXb1BZ?oc=5",
+   "investors": [],
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVVnRzNFeG4tSmZqNkp2RENIUlJOYnVMUDFMS1RvS2gxX1NDdE1GZkl1c1FUN3AzOFhFMllkVUJPNFBtQXd1LVBGYVZyb2ZTZUVKSjZFLTFRazg2b3ZCU2lyZ3dMck5SSldSZkZKZWtMSWdwYUFxdTM2c3hpOW1mRHl4S3Z4LXJIREttTF9fZUhWb081LXlGMmFJeXM4UWRCX2JiMFJqNnB6RXlhVTJrc095X3k2NUNR?oc=5",
    "type": "unknown",
    "usd": 100000000.0,
    "value": 100000000.0
   },
   "name": "Simplexity Robotics",
   "origin": "news",
-  "updated": "2026-11-26",
+  "updated": "2026-12-01",
   "valuation": {
-   "as_of": "2026-11-25",
+   "as_of": "2026-11-30",
    "currency": "USD",
-   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xd2Qtd0tnT1lPZ1JHUm5WX3BhcTRpQ1c0S29Zb1I0V3JuVUllY0VnbTJhZjlDUU5nQ0pJSnZQM1VpMkN2RUJmZE40aHp4LS1OX2oySEM0SHU5WXQyd2NkdVB4aUpObGdtVjNydmk1Z0hDWERUaXhIeFRESHd5cU0?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVVnRzNFeG4tSmZqNkp2RENIUlJOYnVMUDFMS1RvS2gxX1NDdE1GZkl1c1FUN3AzOFhFMllkVUJPNFBtQXd1LVBGYVZyb2ZTZUVKSjZFLTFRazg2b3ZCU2lyZ3dMck5SSldSZkZKZWtMSWdwYUFxdTM2c3hpOW1mRHl4S3Z4LXJIREttTF9fZUhWb081LXlGMmFJeXM4UWRCX2JiMFJqNnB6RXlhVTJrc095X3k2NUNR?oc=5",
    "usd": 1600000000.0,
    "value": 1600000000.0
   }
@@ -6554,13 +6851,13 @@
    "aerial"
   ],
   "country": "JP",
-  "description": "",
+  "description": "Японский разработчик электрических летательных аппаратов (аэротакси).",
   "first_seen": "2026-11-18",
   "focus": [],
   "id": "skydrive",
   "name": "SkyDrive",
   "origin": "news",
-  "updated": "2026-11-27"
+  "updated": "2026-12-01"
  },
  "skyebrowse": {
   "aliases": [],
@@ -6692,6 +6989,20 @@
   "name": "SoftBank Robotics",
   "origin": "seed",
   "updated": "2026-11-17"
+ },
+ "softserve": {
+  "aliases": [
+   "СофтСёрв"
+  ],
+  "categories": [],
+  "country": "US",
+  "description": "IT-компания, предоставляющая услуги разработки ПО и инжиниринга.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "softserve",
+  "name": "SoftServe",
+  "origin": "news",
+  "updated": "2026-12-01"
  },
  "soligorskaya-ptitsefabrika": {
   "aliases": [
@@ -7404,7 +7715,8 @@
   ],
   "categories": [
    "humanoid",
-   "service"
+   "service",
+   "manufacturing"
   ],
   "country": "CN",
   "description": "Китайская компания, разрабатывающая гуманоидных и сервисных роботов",
@@ -7413,7 +7725,7 @@
   "id": "ubtech",
   "name": "UBTech",
   "origin": "seed",
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
  },
  "uc-berkeley": {
   "aliases": [
@@ -7504,7 +7816,8 @@
    "Sereact",
    "Teradyne Robotics",
    "Inbolt",
-   "UR"
+   "UR",
+   "Сереакт"
   ],
   "categories": [
    "manufacturing",
@@ -7518,7 +7831,7 @@
   "id": "universal-robots",
   "name": "Universal Robots",
   "origin": "seed",
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
  },
  "unix-ai": {
   "aliases": [
@@ -8169,7 +8482,7 @@
   "id": "yzi-labs",
   "name": "YZi Labs",
   "origin": "news",
-  "updated": "2026-11-29"
+  "updated": "2026-12-01"
  },
  "zacua-ventures": {
   "aliases": [

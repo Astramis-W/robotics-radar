@@ -133,6 +133,22 @@
   "stage": "serial",
   "updated": "2026-11-30"
  },
+ "aero-robotics-innovation--ai-freymvork-s-ai-mozgom": {
+  "categories": [
+   "components"
+  ],
+  "company_id": "aero-robotics-innovation",
+  "description": "AI-фреймворк для принятия решений и движения роботов в реальном времени.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "aero-robotics-innovation--ai-freymvork-s-ai-mozgom",
+  "name": "AI-фреймворк с AI-мозгом",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZdFhISm1wUmVteWJvQTZNSzI5QWZCX016M0RUTVJhbk9RanRKcFN3SXplOGZ3NjRERkZ3dzNYQktzUk5DWk5JLUtOaHUxX3haQlp0N2tCU2tXOUFFUC1jN3RqX3lNZHZ1MnI4NEQ5eUJBV1Zp0gF0QVVfeXFMTVl0WEhKbXBSZW15Ym9BNk1LMjlBZkJfTXozRFRNUmFuT1FqdEpwU3dJemU4Znc2NERGRnd3M1hCS3NSTkNaTkktS05odTFfeFpCWnQ3a0JTa1c5QUVQLWM3dGpfeU1kdnUycjg0RDl5QkFXVmk?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-12-01"
+ },
  "aerodata--aeroforce-x": {
   "categories": [
    "aerial"
@@ -167,6 +183,22 @@
   ],
   "stage": "pilot",
   "updated": "2026-11-22"
+ },
+ "agility-robotics--digit-5": {
+  "categories": [
+   "humanoid"
+  ],
+  "company_id": "agility-robotics",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "agility-robotics--digit-5",
+  "name": "Digit 5",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVGZhbVhSNnhHdW54S28xSkN6RF90SHJOYW9XQlFCcG9MUUk0bWRvZEVhaEp6TlJ2M2c3aFluYWZSV2pqTzdwMC1TQ2lwUEF0bmNQVUwyV1VSYncwM04xZHM0TkROSlJ5dENtSV90N2FlRVZOUVQ4Y0ZaUzZzT3BndnN2WHdocktkRzQ4ZC1JeDNJS2VUczdTcXdxbXFFaWo2Mnk2bGtSQ2lDeXRxcjM4a2NGNUd6d3FUQ0tDS2dEVWxnMU96RkNlbDFsU3JhZV9CY2pKRjNoQnJfZmZLT3NwMA?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-12-01"
  },
  "agxeed--agbot-t2-series-7": {
   "categories": [
@@ -934,7 +966,8 @@
  },
  "boston-dynamics--mobed": {
   "categories": [
-   "inspection"
+   "inspection",
+   "logistics"
   ],
   "company_id": "boston-dynamics",
   "description": "Роботизированная платформа, выпущенная серийно.",
@@ -944,10 +977,11 @@
   "name": "MobED",
   "sources": [
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kUG5VNkw5QkdwMExFUTF5QlMtZGQyd2Z2UHJKRGI3akhZcFRhTkNkTEdQUDZQTGVQc2tGZHd0MFZZWnhQVnUtd19ydDZ6Y0lyc0h5YlRPZF9aSlNXNTZ6bXliblRsZU00cG9YYldibk1LTVpLVHc?oc=5",
-   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV2pfWEhyLWE4SXp2RUZyd2xfNXowQVRGcGFybjdvV1N5M3c2WHM3aFJ0aU5ldzZacEs2MWFOVFdDdXdrYWtmbXZUT1BYajRFNTVDamdzekZSMVlpbjB4OVVkUkhQTVFsUF9kVll6WjhndS1MdFNIYk0yb29lNW5wck1B0gGWAUFVX3lxTE85aHhORUdfU0duUWloTFpaYmJNQ0JrYmhWUEU5MjJ2YlhnY3RiR1l4N3JCeVZvN1U4U1FveUNEcmc4NzJwa0dfNlhEa0lnQ2hTLW5kV1FodG9JWFZhWTF5UDFGbUVIMzViVlBTNFVsdEhsRmg1UDFnV0FDRjQ3M2ZQcm5FZ3B5RFZSenpyVjFIMmNGLVFEUQ?oc=5"
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV2pfWEhyLWE4SXp2RUZyd2xfNXowQVRGcGFybjdvV1N5M3c2WHM3aFJ0aU5ldzZacEs2MWFOVFdDdXdrYWtmbXZUT1BYajRFNTVDamdzekZSMVlpbjB4OVVkUkhQTVFsUF9kVll6WjhndS1MdFNIYk0yb29lNW5wck1B0gGWAUFVX3lxTE85aHhORUdfU0duUWloTFpaYmJNQ0JrYmhWUEU5MjJ2YlhnY3RiR1l4N3JCeVZvN1U4U1FveUNEcmc4NzJwa0dfNlhEa0lnQ2hTLW5kV1FodG9JWFZhWTF5UDFGbUVIMzViVlBTNFVsdEhsRmg1UDFnV0FDRjQ3M2ZQcm5FZ3B5RFZSenpyVjFIMmNGLVFEUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tU2pieXMxVGs3Q0ZBSDhBY0xVLVJ4T0JYa200RjJLOW05VHNKYUNHQ3g5ZWppaFBQc3JHM0gxLTVpSVJCa0wxc1QwcGNtdnJpd19QNVRsQzJqb05RRUJqOWFNeC1KVUE2Q3hxT2xRT2Y?oc=5"
   ],
-  "stage": "serial",
-  "updated": "2026-11-30"
+  "stage": "pilot",
+  "updated": "2026-12-01"
  },
  "boston-dynamics--spot": {
   "categories": [
@@ -1482,6 +1516,39 @@
   "stage": "unknown",
   "updated": "2026-11-20"
  },
+ "dji--dji-pilot-2": {
+  "categories": [
+   "aerial",
+   "components"
+  ],
+  "company_id": "dji",
+  "description": "Полётное приложение для корпоративных дронов DJI с поддержкой сторонних плагинов.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "dji--dji-pilot-2",
+  "name": "DJI Pilot 2",
+  "sources": [
+   "https://dronexl.co/2026/11/30/dji-pilot-plugins-app-hub-enterprise-controllers/"
+  ],
+  "stage": "serial",
+  "updated": "2026-12-01"
+ },
+ "dji--dji-pilot-plugin": {
+  "categories": [
+   "aerial"
+  ],
+  "company_id": "dji",
+  "description": "Подключаемые плагины для DJI Pilot 2, позволяющие сторонним приложениям работать с корпоративными дронами.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "dji--dji-pilot-plugin",
+  "name": "DJI Pilot Plugin",
+  "sources": [
+   "https://dronedj.com/2026/11/30/dji-pilot-2-drine-plugin/"
+  ],
+  "stage": "unknown",
+  "updated": "2026-12-01"
+ },
  "dji--inspire-2": {
   "categories": [
    "aerial"
@@ -1497,6 +1564,22 @@
   ],
   "stage": "discontinued",
   "updated": "2026-11-26"
+ },
+ "doordash--dot": {
+  "categories": [
+   "delivery"
+  ],
+  "company_id": "doordash",
+  "description": "Электрический колёсный наземный робокурьер для дорог, велодорожек и тротуаров с 8 камерами, 3 лидарами и 4 радарами",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "doordash--dot",
+  "name": "Dot",
+  "sources": [
+   "https://t.me/prorobots/3678"
+  ],
+  "stage": "pilot",
+  "updated": "2026-12-01"
  },
  "dronamics--black-swan": {
   "categories": [
@@ -1657,6 +1740,23 @@
   "stage": "serial",
   "updated": "2026-11-18"
  },
+ "emag--optimus": {
+  "categories": [
+   "humanoid"
+  ],
+  "company_id": "emag",
+  "description": "Гуманоидный робот Tesla.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "emag--optimus",
+  "name": "Optimus",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON0Q3STY3a0w2NlQ2VDIxaDgxQTJ1VUZFQWhZLTlBdzdxSVNHMXpGNGhUaUtpd0p1UTBUMkhvWXVyNjlHeFIxWHZTWmMwQklFWlFxZmZabHlUb0xRMjVsM2x2OGFxbXFYRzhVOXZ0TGRTREJnU000ZmNYN21hZHVDbmJWeWE0SFpaVTkzOW5VWjliUklUa1VpdUhMMjNfendobzd1c3R0NTdpSlhfSFFfbmpwc3FPc1B0YjNrZmVXNXh2TE9JTEZQaWllblExTW8wcUhZMjJLdkM?oc=5",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDRFNUZISXJsVTJNUmFHcGplcVlObHdyQVFsZFY3VlhxNm9uSUU4dk1aMTFtWHIzLTJvdmplU3FuRjNjSlB6XzVlZVUxMVBjOHNpZ3JWZ2UxNXgxS3JnSDhDS2VKNTNxUzQ5SWRrcWZSd205QjFYOHlVY2YybzdpSmtER25BV1JEcXcwM0VtZkI0VGMxejhPWGpFRmVsc1YtRmVwZnJodTlUS1NqVDMyN3p3?oc=5"
+  ],
+  "stage": "serial",
+  "updated": "2026-12-01"
+ },
  "embention--veronte-autopilot-4x-22": {
   "categories": [
    "aerial",
@@ -1673,6 +1773,22 @@
   ],
   "stage": "serial",
   "updated": "2026-11-25"
+ },
+ "enact-intelligence--robotic-touch": {
+  "categories": [
+   "components"
+  ],
+  "company_id": "enact-intelligence",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "enact-intelligence--robotic-touch",
+  "name": "Robotic Touch",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTRFY1U0NG5ueHZXd081ZDhpNmtEVkRmUTRxbWp0Yy1iQU9zbDBBVUZKSGdlVDZaTW9KaW1fUjN5OXBhSW5sNG5IVDBvOXJzb2ZoZDNneDFzYklKWG5oRXNJelZ4YnBJWDNzaVY5b0dQeGZfRENtZDdLQ3c4ZTREdENIbHIxV2pIWTdodkVYRDZndw?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-12-01"
  },
  "engineai--t800": {
   "categories": [
@@ -1724,6 +1840,23 @@
   "stage": "unknown",
   "updated": "2026-11-28"
  },
+ "everstar--titan": {
+  "categories": [
+   "manufacturing",
+   "construction"
+  ],
+  "company_id": "everstar",
+  "description": "Инициатива по производству ядерных реакторов с использованием робототехники, сенсорики и компьютерного зрения.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "everstar--titan",
+  "name": "Titan",
+  "sources": [
+   "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/"
+  ],
+  "stage": "unknown",
+  "updated": "2026-12-01"
+ },
  "exotec--skypod": {
   "categories": [
    "logistics"
@@ -1741,6 +1874,23 @@
   "stage": "serial",
   "updated": "2026-11-27"
  },
+ "faraday-future--ff-omnimind": {
+  "categories": [
+   "components",
+   "service"
+  ],
+  "company_id": "faraday-future",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "faraday-future--ff-omnimind",
+  "name": "FF OmniMind",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEFjTFYxZG9OQVNfR0pidGtlWEJSNEdtcjZTNGpiSTFjMFZGSGpqRG5ndHFaSklqTzUzMUF1eWtQNmVIbWJsVDBmY29rZWZWb2RZRHpIQm5QVTVNTlJLcUJhNlpBNXI3WV9WaTh0VVZzS3gwNXlYY2hmcnNOTHhIN3daWWFVVm96Q05qTHBocWRTdE9mMkp6czhwc2FvOFRVcEE?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-12-01"
+ },
  "faresin--eramix": {
   "categories": [
    "agro"
@@ -1757,6 +1907,23 @@
   ],
   "stage": "prototype",
   "updated": "2026-11-19"
+ },
+ "ff-eai-robotics--ff-omnimind": {
+  "categories": [
+   "components",
+   "service"
+  ],
+  "company_id": "ff-eai-robotics",
+  "description": "",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "ff-eai-robotics--ff-omnimind",
+  "name": "FF OmniMind",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPTVg3OXdGNjJ5aHNpSjdEeGZQX3o0Q2JDYXF1UGE1WWhxb0JteVFnajBRRVRSdjRSTFUxeG1adVV2R0g5QnczNEFtM0IwWGlrY3RaZ25mMWhWbTk4M0ROQzAzdUZuVGE5TU5rV3FUd3lvT3NDanpfR216V0ZmYlNDdFB0ZERWUnhvV3AxLUJFSXVwaUZOTzU5LUdfN0pScVp5R3RWNHpJMTgzTjRCb2YtUHRzajVsWmpMSWZqTXpMY1ZMSjZCSG1RTkZlVElXVGkzbVZESDM3VG9VMjQ4Vm5sbmlXbURRZEQtaVZ1UGFLT0NnNTJIWUltQXVXV01OdkhiYjhqQUNOSkVjZHVlbUx5bXhPV1BYNFhsSmdBdHlBc3VpU1FreGNXaUliSzZtc0RNaUpQMXpfSDNFek54WXp0aXpYTEZBS2NNSjVzTWdaRm1IMV9NZjFKQi14WXZlc01JaUVDOFkxN2tZMTNHSVVPb3dMd3ZHUQ?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-12-01"
  },
  "figure-ai--figure-02": {
   "categories": [
@@ -4512,7 +4679,8 @@
  },
  "ubtech--walker-s3": {
   "categories": [
-   "humanoid"
+   "humanoid",
+   "manufacturing"
   ],
   "company_id": "ubtech",
   "description": "Гуманоидный робот с 8-часовыми сменами и вычислительной мощностью 2070 TOPS.",
@@ -4523,10 +4691,11 @@
   "sources": [
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHVfWUx5cXVDN1ZzODRlNVdhR1huaGM1SEdTSGo5UFlMWDY5dXpYaElNU2V3cXBNMk1tcWktM0R0UW9VLWlrVU01STloa1RHS0xqM3hmLWVXQTFia0U2MC1PQ1BNWVJxdUFtZFRJT0lsT2xOa1RjTGRrV1NUNTlZaDI1d3BqQUYwS0FIc0xfSjc?oc=5",
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUVZVVo2MXRCeUFtZDVwWTV3Q3laREpNZS1JaE1jTndpcERFSWN6eHVnVzNOU0pBeXJEMGZWYll4X0I5SkxIaklYYUNWSWlScEFrRGZzTXZkQ3FyUHBJZnZwSHhFVncwMmxScXl2cnZicS03UkVqRE91QldYU21pZW9Oc0pZaGxndUd0TFpKOGROeXhQNUFv0gGXAUFVX3lxTFBZRVlVWjYxdEJ5QW1kNXBZNXdDeVpESk1lLUloTWNOd2lwREVJY3p4dWdXM05TSkF5ckQwZlZiWXhfQjlKTEhqSVhhQ1ZJaVJwQWtEZnNNdmRDcXJQcElmdnBIeEVWdzAybFJxeXZydmJxLTdSRWpET3VCV1hTbWllb05zSllobGd1R3RMWko4ZE55eFA1QW8?oc=5",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekl1djNTMk9BYVEzcklFVGZpT2gzVUUtOU9MTjExb3NIczZoUUk4N1FHSWxFZy04dnlBdkFMd0M1VkJXQ2wtanpuZHNubVFoQU5sRzM3S0RaSjVhWE9WQnY0cWZKUExUWHlFSzdGbUExdHRocXNJMUx4U005d0U1b01VaFI2NmE4MU84LWVQXzFPN3hRbkVfUm1kTzlWWkpKU2c?oc=5"
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekl1djNTMk9BYVEzcklFVGZpT2gzVUUtOU9MTjExb3NIczZoUUk4N1FHSWxFZy04dnlBdkFMd0M1VkJXQ2wtanpuZHNubVFoQU5sRzM3S0RaSjVhWE9WQnY0cWZKUExUWHlFSzdGbUExdHRocXNJMUx4U005d0U1b01VaFI2NmE4MU84LWVQXzFPN3hRbkVfUm1kTzlWWkpKU2c?oc=5",
+   "https://3dnews.ru/1151964"
   ],
   "stage": "unknown",
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
  },
  "uc-berkeley--robosimstudio": {
   "categories": [
@@ -4567,6 +4736,38 @@
   ],
   "stage": "serial",
   "updated": "2026-11-24"
+ },
+ "universal-robots--cortex": {
+  "categories": [
+   "logistics"
+  ],
+  "company_id": "universal-robots",
+  "description": "Дуальные роботы для приёма, оценки, складывания и сортировки возвращённой одежды на базе ИИ-платформы Cortex.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "universal-robots--cortex",
+  "name": "Cortex",
+  "sources": [
+   "https://roboticsandautomationnews.com/2026/11/30/sereact-ms-direct-and-bestsecret-begin-live-operations-of-dual-arm-robots-for-fashion-returns/107844/"
+  ],
+  "stage": "serial",
+  "updated": "2026-12-01"
+ },
+ "universal-robots--dvurukiy-robot-dlya-obrabotki-vozvratov": {
+  "categories": [
+   "logistics"
+  ],
+  "company_id": "universal-robots",
+  "description": "Двурукие роботы для автоматизации обработки возвратов в сфере моды.",
+  "first_seen": "2026-12-01",
+  "focus": [],
+  "id": "universal-robots--dvurukiy-robot-dlya-obrabotki-vozvratov",
+  "name": "Двурукий робот для обработки возвратов",
+  "sources": [
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnZqQmd3UFQ1NEdmcy05NFBiRlU2UkdUa2t6LTFYVjhJVjBPQ3MzZnJ2RHZNUEVzMWY1NzgxeEU4SklCTHRoMmpmZ3BudnBWRlNRWTQtdEhtSzZnUFEzWGVUVVh0MFpGc3ZwOTZpY0IwVkJnRVAzVHdwVk1SaUFLOEtVYTQ3M3E3ckpMYTNUaEJWY0pERWVtRg?oc=5"
+  ],
+  "stage": "unknown",
+  "updated": "2026-12-01"
  },
  "universal-robots--inbolt-standard": {
   "categories": [
